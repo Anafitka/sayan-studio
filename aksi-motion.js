@@ -1,11 +1,44 @@
-/* AKSI Vantage Interactions: Language Switcher, Live 3D Layer Switches, Case Tabs, Scope Explorer */
+/* AKSI Studio Interactions: Dynamic Nav Contrast, Apple Scroll-Scrub Manifesto, Live Auto Calculator, RustForge Tabs, EN/RU */
 (() => {
-  // 1. Language Switcher (EN default, ?lang=ru for Bishkek/CIS)
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // 1. Adaptive Navbar Contrast (transparent on 3D chrome hero, crisp light over gallery white, dark over footer)
+  const nav = document.getElementById("site-nav");
+  const hero = document.getElementById("hero-stage");
+  const footer = document.getElementById("contact");
+
+  function updateNavTheme() {
+    if (!nav || !hero) return;
+    const heroRect = hero.getBoundingClientRect();
+    const footerRect = footer ? footer.getBoundingClientRect() : null;
+    if (footerRect && footerRect.top <= 64) {
+      nav.classList.remove("is-light");
+      nav.classList.add("is-dark-solid");
+    } else if (heroRect.bottom <= 64) {
+      nav.classList.remove("is-dark-solid");
+      nav.classList.add("is-light");
+    } else if (window.scrollY > 24) {
+      nav.classList.remove("is-light");
+      nav.classList.add("is-dark-solid");
+    } else {
+      nav.classList.remove("is-light", "is-dark-solid");
+    }
+  }
+  window.addEventListener("scroll", updateNavTheme, { passive: true });
+  window.addEventListener("resize", updateNavTheme, { passive: true });
+
+  // 2. Language Switcher (EN default, ?lang=ru for Bishkek)
   const langBtns = document.querySelectorAll("[data-lang-btn]");
   const i18nEls = document.querySelectorAll("[data-ru]");
-  i18nEls.forEach((el) => {
-    el.dataset.en = el.textContent;
-  });
+  i18nEls.forEach((el) => { el.dataset.en = el.textContent; });
+
+  function renderManifestoWords() {
+    const el = document.getElementById("manifesto-text");
+    if (!el) return;
+    const words = el.textContent.trim().split(/\s+/);
+    el.innerHTML = words.map((w) => `<span class="m-word">${w}</span>`).join(" ");
+    setupManifestoScroll();
+  }
 
   function applyLang(lang) {
     const isRu = lang === "ru";
@@ -14,14 +47,8 @@
     i18nEls.forEach((el) => {
       el.textContent = isRu ? el.dataset.ru : el.dataset.en;
     });
-
-    // Keep scope explorer aligned with market currency
-    const activeScope = document.querySelector('[data-scope-btn][aria-selected="true"]');
-    if (isRu && activeScope && (activeScope.dataset.scopeBtn === "fix" || activeScope.dataset.scopeBtn === "rebuild")) {
-      activateScope("clinic");
-    } else if (!isRu && activeScope && (activeScope.dataset.scopeBtn === "clinic" || activeScope.dataset.scopeBtn === "auto")) {
-      activateScope("fix");
-    }
+    renderManifestoWords();
+    updateCalc();
 
     const url = new URL(window.location.href);
     if (isRu) url.searchParams.set("lang", "ru");
@@ -31,19 +58,76 @@
 
   langBtns.forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.langBtn)));
 
-  // 2. Live 3D Point Cloud Layer Switches
-  const layerSwitches = document.querySelectorAll("[data-layer-switch]");
-  layerSwitches.forEach((sw) => {
-    sw.addEventListener("click", () => {
-      const next = sw.getAttribute("aria-checked") !== "true";
-      sw.setAttribute("aria-checked", String(next));
-      if (window.aksiCloudLayers) {
-        window.aksiCloudLayers.set(sw.dataset.layerSwitch, next);
-      }
+  // 3. Apple Keynote Scroll-Scrubbed Word Illumination (Zero dependencies, buttery 60fps)
+  let manifestoWords = [];
+  function setupManifestoScroll() {
+    manifestoWords = [...document.querySelectorAll(".m-word")];
+    if (reduced) {
+      manifestoWords.forEach((w) => w.classList.add("is-lit"));
+      return;
+    }
+    updateManifestoLit();
+  }
+
+  function updateManifestoLit() {
+    const band = document.getElementById("manifesto-band");
+    if (!band || !manifestoWords.length || reduced) return;
+    const rect = band.getBoundingClientRect();
+    const vh = window.innerHeight || 800;
+    const start = vh * 0.82;
+    const end = vh * 0.16;
+    const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end + rect.height * 0.35)));
+    const lit = Math.ceil(progress * manifestoWords.length);
+    for (let i = 0; i < manifestoWords.length; i++) {
+      manifestoWords[i].classList.toggle("is-lit", i < lit);
+    }
+  }
+  window.addEventListener("scroll", updateManifestoLit, { passive: true });
+
+  // 4. Live Automotive Detailing Matrix Calculator (Car Class x Service)
+  const PRICES = {
+    sedan: { wash: 5500, polish: 9000, ppf: 22000 },
+    suv: { wash: 7000, polish: 11500, ppf: 26000 },
+    jeep: { wash: 8500, polish: 14000, ppf: 32000 },
+  };
+  const TIMES = {
+    wash: { ru: "Готово за 5 часов", en: "Ready in 5 hours" },
+    polish: { ru: "Готово за 1 день", en: "Ready in 1 day" },
+    ppf: { ru: "Готово за 2 дня", en: "Ready in 2 days" },
+  };
+  let selectedClass = "sedan";
+  let selectedSvc = "wash";
+
+  const classBtns = document.querySelectorAll("[data-car-class]");
+  const svcBtns = document.querySelectorAll("[data-car-svc]");
+  const priceOut = document.getElementById("calc-price");
+  const timeOut = document.getElementById("calc-time");
+
+  function updateCalc() {
+    const som = PRICES[selectedClass][selectedSvc];
+    const formatted = String(som).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0");
+    const isRu = document.documentElement.lang === "ru";
+    if (priceOut) priceOut.textContent = `${formatted} ${isRu ? "сом" : "KGS"}`;
+    if (timeOut) timeOut.textContent = isRu ? TIMES[selectedSvc].ru : TIMES[selectedSvc].en;
+  }
+
+  classBtns.forEach((b) => {
+    b.addEventListener("click", () => {
+      selectedClass = b.dataset.carClass;
+      classBtns.forEach((btn) => btn.setAttribute("aria-pressed", String(btn === b)));
+      updateCalc();
     });
   });
 
-  // 3. RustForge Proof Tabs (After / Before)
+  svcBtns.forEach((b) => {
+    b.addEventListener("click", () => {
+      selectedSvc = b.dataset.carSvc;
+      svcBtns.forEach((btn) => btn.setAttribute("aria-pressed", String(btn === b)));
+      updateCalc();
+    });
+  });
+
+  // 5. RustForge Proof Tabs
   document.querySelectorAll("[data-tabs]").forEach((group) => {
     const tabs = group.querySelectorAll('[role="tab"]');
     tabs.forEach((tab) => {
@@ -59,26 +143,11 @@
     });
   });
 
-  // 4. Interactive Scope & Niche Spec Explorer
-  const scopeBtns = document.querySelectorAll("[data-scope-btn]");
-  const scopePanels = document.querySelectorAll("[data-scope-panel]");
-
-  function activateScope(id) {
-    scopeBtns.forEach((b) => {
-      const active = b.dataset.scopeBtn === id;
-      b.setAttribute("aria-selected", String(active));
-      b.tabIndex = active ? 0 : -1;
-    });
-    scopePanels.forEach((p) => {
-      p.hidden = p.dataset.scopePanel !== id;
-    });
-  }
-
-  scopeBtns.forEach((b) => {
-    b.addEventListener("click", () => activateScope(b.dataset.scopeBtn));
-  });
-
   if (new URLSearchParams(window.location.search).get("lang") === "ru") {
     applyLang("ru");
+  } else {
+    renderManifestoWords();
+    updateCalc();
   }
+  updateNavTheme();
 })();
