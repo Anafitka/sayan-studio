@@ -26,9 +26,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=6">
-  <script src="./aksi-chrome.js?v=6" defer></script>
-  <script src="./aksi-motion.js?v=6" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=7">
+  <script src="./vendor/gsap.min.js?v=7" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js?v=7" defer></script>
+  <script src="./aksi-chrome.js?v=7" defer></script>
+  <script src="./aksi-motion.js?v=7" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-ru="Перейти к содержанию">Skip to content</a>
@@ -54,6 +56,7 @@
         <a class="btn btn--nav" href="mailto:oljobaevsayan@gmail.com?subject=AKSI%20Project%20Inquiry" data-ru="Написать">Start</a>
       </div>
     </div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main">
@@ -239,7 +242,7 @@
         </dl>
       </div>
 
-      <div class="footer-giant" aria-hidden="true">AKSI</div>
+      <div class="footer-giant" aria-hidden="true"><span class="giant-mask"><span class="giant-char">A</span></span><span class="giant-mask"><span class="giant-char">K</span></span><span class="giant-mask"><span class="giant-char">S</span></span><span class="giant-mask"><span class="giant-char">I</span></span></div>
 
       <div class="colophon">
         <span>AKSI, 2026</span>
