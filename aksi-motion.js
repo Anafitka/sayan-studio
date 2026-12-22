@@ -257,7 +257,7 @@
         duration: 0.95,
         clearProps: "transform,opacity",
       }, 0.16)
-      .from(".chrome-hero__lead, .chrome-hero__actions > *", {
+      .from(".chrome-hero__lead, .chrome-hero__actions > *, .hero.desk .lead, .hero__actions > *", {
         y: 22,
         opacity: 0,
         duration: 0.62,
@@ -280,19 +280,33 @@
       });
     });
 
-    // Interactive works smooth architectural scale + elevation entrance
-    document.querySelectorAll(".work-auto, .work-card").forEach((card, idx) => {
+    // Interactive works + subpage workflow cards smooth architectural scale + elevation entrance
+    document.querySelectorAll(".work-auto, .work-card, .workflow-list li, .rails-sheet").forEach((card, idx) => {
       window.gsap.from(card, {
-        y: 52,
+        y: 48,
         scale: 0.965,
         opacity: 0,
-        duration: 0.92,
-        delay: idx === 2 ? 0.1 : 0,
+        duration: 0.86,
+        delay: (idx % 3) * 0.08,
         ease: "power3.out",
         clearProps: "transform,opacity",
-        scrollTrigger: { trigger: card, start: "top 90%", once: true },
+        scrollTrigger: { trigger: card, start: "top 91%", once: true },
       });
     });
+
+    // Subpage pricing table rows cascade
+    const subRows = document.querySelectorAll(".pricing-table tbody tr");
+    if (subRows.length) {
+      window.gsap.from(subRows, {
+        y: 24,
+        opacity: 0,
+        duration: 0.72,
+        stagger: 0.1,
+        ease: "power3.out",
+        clearProps: "transform,opacity",
+        scrollTrigger: { trigger: ".pricing-table", start: "top 90%", once: true },
+      });
+    }
 
     // Pricing rows staggered crisp cascade
     const priceRows = document.querySelectorAll(".price-row");

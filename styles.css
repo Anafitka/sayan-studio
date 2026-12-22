@@ -1,5 +1,5 @@
 /* AKSI Studio Design System: Sculptural 3D Chrome + High-Contrast Gallery White */
-@import url("./tokens.css?v=8");
+@import url("./tokens.css?v=9");
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -273,24 +273,35 @@ img, svg, canvas { display: block; max-width: 100%; }
   gap: 16px;
 }
 
-/* Subpage Hero Fallback (Bishkek & SaaS SEO pages) */
+/* Subpage Hero with Live 3D Chrome Sculpture */
 .hero.desk {
-  padding: 132px 0 72px;
+  position: relative;
+  min-height: 76svh;
+  display: flex;
+  align-items: flex-end;
+  padding: 136px 0 76px;
   background: var(--dark-bg);
   color: var(--dark-ink);
   border-bottom: 1px solid var(--dark-line);
+  overflow: hidden;
+}
+.hero.desk > .container {
+  position: relative;
+  z-index: 2;
 }
 .hero.desk h1 {
-  font-size: clamp(2.3rem, 5vw, 4rem);
+  font-size: clamp(2.45rem, 5.4vw, 4.4rem);
   font-weight: 600;
-  line-height: 1.02;
-  letter-spacing: -0.04em;
-  margin-bottom: 18px;
+  line-height: 0.98;
+  letter-spacing: -0.044em;
+  margin-bottom: 20px;
+  max-width: 16ch;
 }
 .hero.desk .lead {
   color: var(--dark-ink-2);
-  font-size: 1.12rem;
-  margin-bottom: 28px;
+  font-size: 1.08rem;
+  max-width: 48ch;
+  margin-bottom: 30px;
 }
 .hero__actions {
   display: flex;
@@ -623,25 +634,38 @@ img, svg, canvas { display: block; max-width: 100%; }
 .workflow-list li {
   background: var(--light-surface);
   border: 1px solid var(--light-line);
-  border-radius: 16px;
-  padding: 28px;
+  border-radius: var(--radius-md);
+  padding: 32px;
+  transition: transform 0.32s var(--ease-out), border-color 0.24s var(--ease-out);
 }
-.workflow-list__title { font-size: 1.18rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 10px; }
-.workflow-list__desc { color: var(--light-ink-2); font-size: 0.94rem; }
+.workflow-list li:hover {
+  transform: translateY(-4px);
+  border-color: var(--light-line-strong);
+}
+.workflow-list__title { font-size: 1.24rem; font-weight: 600; letter-spacing: -0.025em; margin-bottom: 10px; line-height: 1.2; }
+.workflow-list__desc { color: var(--light-ink-2); font-size: 0.95rem; }
 .rails-sheet {
   margin-top: 28px;
-  padding: 28px;
-  border-radius: 16px;
-  background: var(--light-bg);
-  border: 1px solid var(--light-line);
+  padding: 32px;
+  border-radius: var(--radius-md);
+  background: var(--dark-surface);
+  color: var(--dark-ink);
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 20px;
 }
-.rails-sheet__title { display: block; font-weight: 600; margin-bottom: 4px; }
-.rails-sheet__copy { color: var(--light-ink-2); font-size: 0.94rem; }
+.rails-sheet__title { display: block; font-size: 1.1rem; font-weight: 600; margin-bottom: 6px; color: var(--dark-ink); }
+.rails-sheet__copy { color: var(--dark-ink-2); font-size: 0.95rem; }
+.rails-sheet .btn--card { background: var(--dark-ink); color: var(--dark-bg); border-color: var(--dark-ink); }
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--dark-line);
+}
 
 /* ACT 5: PITCH-BLACK MONUMENTAL STUDIO FOOTER */
 .site-footer {
@@ -746,9 +770,17 @@ img, svg, canvas { display: block; max-width: 100%; }
 .colophon__links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 20px;
 }
 .colophon__links a:hover { color: var(--dark-ink); }
+.colophon__links .footer-email {
+  font-size: inherit;
+  border-bottom: 0;
+  padding-bottom: 0;
+  font-weight: 600;
+  color: var(--dark-ink);
+}
 
 @media (max-width: 960px) {
   .site-nav__links { display: none; }
@@ -757,6 +789,7 @@ img, svg, canvas { display: block; max-width: 100%; }
   .works-split,
   .price-row,
   .footer-top,
+  .footer-grid,
   .workflow-list {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -770,6 +803,14 @@ img, svg, canvas { display: block; max-width: 100%; }
 }
 
 @media (max-width: 600px) {
+  .hero.desk::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 7, 9, 0.16) 0%, rgba(7, 7, 9, 0.72) 72%, rgba(7, 7, 9, 0.92) 100%);
+    z-index: 1;
+    pointer-events: none;
+  }
   .site-nav__inner { height: 64px; gap: 10px; }
   .site-nav__tools { gap: 8px; }
   .btn--nav { padding: 0 14px; font-size: 0.82rem; }

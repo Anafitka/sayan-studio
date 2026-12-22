@@ -29,6 +29,7 @@
     uniform float u_press;
     uniform float u_scroll;
     uniform float u_intro;
+    uniform float u_shiftX;
 
     mat2 rot(float a) {
       float s = sin(a), c = cos(a);
@@ -112,7 +113,8 @@
       vec2 uv = (v_uv - 0.5) * aspect;
 
       float isPortrait = step(u_res.x, u_res.y);
-      vec2 framedUv = uv - vec2(0.0, isPortrait * 0.13 - u_scroll * 0.22);
+      float desktopShift = mix(u_shiftX, 0.0, isPortrait);
+      vec2 framedUv = uv - vec2(desktopShift, isPortrait * 0.13 - u_scroll * 0.22);
 
       // Camera pulls gently closer as you scroll down (Apple Pro hardware feel)
       float camDist = mix(3.45, 5.15, isPortrait) - u_scroll * 0.65 + (1.0 - u_intro) * 0.7;
@@ -207,6 +209,8 @@
   const uPress = gl.getUniformLocation(prog, "u_press");
   const uScroll = gl.getUniformLocation(prog, "u_scroll");
   const uIntro = gl.getUniformLocation(prog, "u_intro");
+  const uShiftX = gl.getUniformLocation(prog, "u_shiftX");
+  const shiftX = canvas.dataset.chromeAlign === "right" ? 0.36 : 0.0;
 
   let mx = 0.56, my = 0.54, tx = 0.56, ty = 0.54;
   let press = 0, targetPress = 0;
@@ -278,6 +282,7 @@
       gl.uniform1f(uPress, press);
       gl.uniform1f(uScroll, reduced ? 0.0 : scrollVal);
       gl.uniform1f(uIntro, intro);
+      gl.uniform1f(uShiftX, shiftX);
       gl.drawArrays(gl.TRIANGLES, 0, 6);
     }
     if (!reduced) requestAnimationFrame(frame);
