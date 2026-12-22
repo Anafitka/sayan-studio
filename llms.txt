@@ -1,23 +1,22 @@
-# AKSI
+# AKSI (Бишкек, Кыргызстан)
 
-> Calm, bespoke landing page redesigns and AI-search GEO engineering for US indie SaaS startups and local businesses in Bishkek, Kyrgyzstan.
+> Студия создания быстрых мобильных сайтов, 3D-веба, калькуляторов и SEO-разметки под Google для бизнеса в Бишкеке, Кыргызстане и СНГ.
 
-## Services & Pricing
-- GEO + CRO Fix Pack (US/Global): $49 one-time, 24-hour delivery (custom /llms.txt, validated JSON-LD, rewritten hero copy, zero CMS access needed).
-- SaaS Landing Page Redesign (US/Global): $350 to $900, 72-hour delivery (bespoke design system, interactive visual, full GEO markup).
-- Local Business Mini-Sites (Bishkek / Kyrgyzstan): 5,000 to 15,000 KGS, 24-hour delivery (mobile-first pricing, WhatsApp booking button, Google SEO).
+## Услуги и цены (в сомах)
+- Мобильный мини-сайт под ключ: 5 000 - 15 000 сом, срок 24 часа (прайс в сомах, кнопка записи в WhatsApp, маршрут 2GIS, базовое SEO под Google).
+- Флагманский 3D-сайт студии AKSI: 20 000 - 45 000 сом, срок 72 часа (индивидуальный дизайн, живая WebGL 3D-графика, интерактивный калькулятор, полная индексация в Google и ChatGPT).
 
-## Pages
-- [Home](https://anafitka.github.io/sayan-studio/): Studio overview, RustForge Show HN case, and pricing
-- [SaaS Landing Redesign (EN)](https://anafitka.github.io/sayan-studio/saas-landing-redesign.html): Redesigns and GEO Fix Packs for US startups
-- [Landing Pages in Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/lending-bishkek.html): Hub for local businesses in Bishkek and Kyrgyzstan
-- [Dentistry Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/stomatologiya-bishkek.html)
-- [Beauty Salon Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/salon-krasoty-bishkek.html)
-- [Auto Service & Detailing Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/avtoservis-bishkek.html)
-- [Cafe & Delivery QR Menu Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/kafe-dostavka-bishkek.html)
-- [Courses & Tutors Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/kursy-bishkek.html)
+## Страницы
+- [Главная AKSI](https://anafitka.github.io/sayan-studio/): Живая 3D-графика, калькулятор, 6 ниш и тарифы
+- [Лендинги в Бишкеке](https://anafitka.github.io/sayan-studio/ru/lending-bishkek.html)
+- [Сайт для стоматологии в Бишкеке](https://anafitka.github.io/sayan-studio/ru/stomatologiya-bishkek.html)
+- [Сайт для салона красоты в Бишкеке](https://anafitka.github.io/sayan-studio/ru/salon-krasoty-bishkek.html)
+- [Сайт для автосервиса и детейлинга в Бишкеке](https://anafitka.github.io/sayan-studio/ru/avtoservis-bishkek.html)
+- [Сайт и QR-меню для кафе и доставки в Бишкеке](https://anafitka.github.io/sayan-studio/ru/kafe-dostavka-bishkek.html)
+- [Сайт для курсов и школ в Бишкеке](https://anafitka.github.io/sayan-studio/ru/kursy-bishkek.html)
 
-## Contact
+## Контакты
 - WhatsApp: +996 502 787 928 (https://wa.me/996502787928)
 - Email: oljobaevsayan@gmail.com
-- Location: Bishkek, Kyrgyzstan (UTC+6)
+- Оплата: O!Bank, О!Деньги, MBank
+- Город: Бишкек, Кыргызстан (UTC+6)
