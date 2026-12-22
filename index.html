@@ -27,11 +27,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=10">
-  <script src="./vendor/gsap.min.js?v=10" defer></script>
-  <script src="./vendor/ScrollTrigger.min.js?v=10" defer></script>
-  <script src="./aksi-chrome.js?v=10" defer></script>
-  <script src="./aksi-motion.js?v=10" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=11">
+  <script src="./vendor/gsap.min.js?v=11" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js?v=11" defer></script>
+  <script src="./aksi-chrome.js?v=11" defer></script>
+  <script src="./aksi-motion.js?v=11" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-ru="Перейти к содержанию">Skip to content</a>
@@ -93,34 +93,34 @@
         <div class="works-stack">
           <article class="work-auto" aria-labelledby="work-auto-title">
             <div>
-              <span class="work-index" data-ru="01 / Живой интерактив">01 / Live Configurator</span>
-              <h3 id="work-auto-title" class="work-title" data-ru="Калькулятор детейлинга в реальном времени">Live automotive detailing configurator</h3>
-              <p class="work-desc" data-ru="Вместо скриншота прайса в Instagram клиент выбирает класс авто и услугу, сразу видит точную цену в сомах и пишет в WhatsApp.">Instead of forcing drivers to guess prices from Instagram highlights, clients tap their car class and package to see an exact quote immediately.</p>
-              <a id="calc-wa-btn" class="btn" href="mailto:oljobaevsayan@gmail.com?subject=AKSI%20Interactive%20Calculator%20Website" data-ru="Хочу такой же сайт в WhatsApp">Build a calculator like this</a>
+              <span class="work-index" data-ru="01 / Живой интерактив">01 / Live Estimator</span>
+              <h3 id="work-auto-title" class="work-title" data-ru="Калькулятор детейлинга в реальном времени">Interactive SaaS sprint estimator</h3>
+              <p class="work-desc" data-ru="Вместо скриншота прайса в Instagram клиент выбирает класс авто и услугу, сразу видит точную цену в сомах и пишет в WhatsApp.">Pick your engagement tier and technical scope to see exact fixed pricing and turnaround before sending a single email.</p>
+              <a id="calc-wa-btn" class="btn" href="mailto:oljobaevsayan@gmail.com?subject=AKSI%20Sprint%20Estimate" data-ru="Хочу такой же сайт в WhatsApp">Lock this estimate by email</a>
             </div>
 
             <div class="calc-panel">
               <div class="calc-group">
-                <span class="calc-label" data-ru="Класс автомобиля">Vehicle class</span>
-                <div class="calc-pills" role="group" aria-label="Vehicle class">
-                  <button type="button" class="calc-pill" data-car-class="sedan" aria-pressed="true" data-ru="Седан">Sedan</button>
-                  <button type="button" class="calc-pill" data-car-class="suv" aria-pressed="false" data-ru="Кроссовер">Crossover</button>
-                  <button type="button" class="calc-pill" data-car-class="jeep" aria-pressed="false" data-ru="Внедорожник">Large SUV</button>
+                <span class="calc-label" data-ru="Класс автомобиля">Engagement tier</span>
+                <div class="calc-pills" role="group" aria-label="Primary option">
+                  <button type="button" class="calc-pill" data-car-class="sedan" aria-pressed="true" data-ru="Седан">GEO Fix Pack</button>
+                  <button type="button" class="calc-pill" data-car-class="suv" aria-pressed="false" data-ru="Кроссовер">Landing Rebuild</button>
+                  <button type="button" class="calc-pill" data-car-class="jeep" aria-pressed="false" data-ru="Внедорожник">3D Flagship</button>
                 </div>
               </div>
 
               <div class="calc-group">
-                <span class="calc-label" data-ru="Пакет работ">Service package</span>
-                <div class="calc-pills" role="group" aria-label="Service package">
-                  <button type="button" class="calc-pill" data-car-svc="wash" aria-pressed="true" data-ru="Химчистка">Interior</button>
-                  <button type="button" class="calc-pill" data-car-svc="polish" aria-pressed="false" data-ru="Полировка">Polish</button>
-                  <button type="button" class="calc-pill" data-car-svc="ppf" aria-pressed="false" data-ru="Бронепленка">PPF Film</button>
+                <span class="calc-label" data-ru="Пакет работ">Deliverable depth</span>
+                <div class="calc-pills" role="group" aria-label="Secondary option">
+                  <button type="button" class="calc-pill" data-car-svc="wash" aria-pressed="true" data-ru="Химчистка">Core Markup</button>
+                  <button type="button" class="calc-pill" data-car-svc="polish" aria-pressed="false" data-ru="Полировка">Interactive UI</button>
+                  <button type="button" class="calc-pill" data-car-svc="ppf" aria-pressed="false" data-ru="Бронепленка">WebGL + Motion</button>
                 </div>
               </div>
 
               <div class="calc-result">
-                <div id="calc-price" class="calc-price num">5&nbsp;500 сом</div>
-                <span id="calc-time" class="calc-time">Ready in 5 hours</span>
+                <div id="calc-price" class="calc-price num">$49</div>
+                <span id="calc-time" class="calc-time">Delivered in 24 hours</span>
               </div>
             </div>
           </article>
@@ -199,12 +199,12 @@
         </div>
 
         <div class="niche-tabs" role="tablist" aria-label="Business solutions">
-          <button type="button" class="niche-tab" role="tab" aria-selected="true" data-niche-btn="saas" data-ru="Стартапы / SaaS">US SaaS</button>
-          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="dental" data-ru="Стоматология">Dentistry</button>
-          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="salon" data-ru="Салон красоты">Beauty Salon</button>
-          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="auto" data-ru="Детейлинг и СТО">Auto Detailing</button>
-          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="cafe" data-ru="Кафе и QR-меню">Cafe &amp; Delivery</button>
-          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="courses" data-ru="Курсы и школы">Courses</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="true" data-niche-btn="saas" data-ru="Стартапы / SaaS">Indie SaaS</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="dental" data-ru="Стоматология">AI &amp; DevTools</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="salon" data-ru="Салон красоты">B2B Cloud</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="auto" data-ru="Детейлинг и СТО">Web3 &amp; Crypto</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="cafe" data-ru="Кафе и QR-меню">Mobile Apps</button>
+          <button type="button" class="niche-tab" role="tab" aria-selected="false" tabindex="-1" data-niche-btn="courses" data-ru="Курсы и школы">GEO Audits</button>
         </div>
 
         <div id="niche-stage" class="niche-stage">
@@ -263,20 +263,20 @@
       <div class="footer-top">
         <div class="footer-lead">
           <h2 data-ru="Пришлите ссылку на ваш сайт или Instagram.">Send your URL.</h2>
-          <p data-ru="Напишите в WhatsApp или на почту. Вернемся с конкретным предложением и эскизом первого экрана до любой оплаты.">Email your homepage URL or message on WhatsApp. We reply with verified findings or a visual concept before any payment.</p>
+          <p data-ru="Напишите в WhatsApp или на почту. Вернемся с конкретным предложением и эскизом первого экрана до любой оплаты.">Email your homepage URL. We reply with three verified code findings or a first-fold preview before any invoice.</p>
           <div class="footer-contacts">
-            <a class="footer-email" href="https://wa.me/996502787928?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B2%20AKSI" target="_blank" rel="noopener noreferrer">WhatsApp +996 502 787 928</a>
-            <a class="footer-email footer-email--sub" href="mailto:oljobaevsayan@gmail.com">oljobaevsayan@gmail.com</a>
+            <a id="footer-primary-contact" class="footer-email" href="mailto:oljobaevsayan@gmail.com" data-href-ru="https://wa.me/996502787928?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B2%20AKSI" data-ru="WhatsApp +996 502 787 928">oljobaevsayan@gmail.com</a>
+            <a id="footer-secondary-contact" class="footer-email footer-email--sub" href="https://wa.me/996502787928" target="_blank" rel="noopener noreferrer" data-ru="oljobaevsayan@gmail.com" data-href-ru="mailto:oljobaevsayan@gmail.com" hidden>WhatsApp +996 502 787 928</a>
           </div>
         </div>
 
         <dl class="studio-facts">
           <dt data-ru="Студия">Studio</dt>
           <dd>AKSI</dd>
-          <dt>WhatsApp</dt>
-          <dd><a href="https://wa.me/996502787928" target="_blank" rel="noopener noreferrer">+996 502 787 928</a></dd>
-          <dt data-ru="Локация">Location</dt>
-          <dd data-ru="Бишкек, Кыргызстан (UTC+6)">Bishkek, Kyrgyzstan (UTC+6)</dd>
+          <dt data-ru="WhatsApp">Markets</dt>
+          <dd data-ru="+996 502 787 928">United States, Europe, Global</dd>
+          <dt data-ru="Локация">Turnaround</dt>
+          <dd data-ru="Бишкек, Кыргызстан (UTC+6)">24 to 72 hours (async remote)</dd>
           <dt data-ru="Оплата">Settlement</dt>
           <dd data-ru="O!Bank, О!Деньги, MBank">USDC, USDT TRC-20, SWIFT USD</dd>
         </dl>

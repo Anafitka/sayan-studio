@@ -88,19 +88,19 @@
         external: true,
       },
       en: {
-        kicker: "Clinics & Dental Practices",
-        heading: "Calm clinic site with transparent pricing and one-tap booking",
-        desc: "Patients check service prices, doctors, and directions in ten seconds and book straight via WhatsApp without calling reception.",
+        kicker: "AI Products & Developer Tools",
+        heading: "Technical landing pages that engineers actually trust",
+        desc: "Zero marketing fluff or stock blobs. Clean code specimens, clear benchmarks, and server-rendered markup built for Show HN traffic.",
         items: [
-          "Clean structured price list for cleaning, exams, and treatments",
-          "One-tap WhatsApp booking button with prefilled consultation message",
-          "Local Dentist JSON-LD markup and map route integration",
+          "Developer-first hierarchy with real architecture proof above the fold",
+          "Verified SSR H1, Open Graph share cards, and /llms.txt documentation",
+          "Fast static delivery that loads cleanly under high Hacker News spikes",
         ],
-        price: "5,000 - 15,000 KGS",
-        meta: "24-hour delivery. Preview first, settle via O!Bank, O!Dengi, or MBank.",
-        cta: "Message on WhatsApp",
-        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a clinic website preview from AKSI")}`,
-        external: true,
+        price: "$350 to $900",
+        meta: "72-hour flagship sprint. Direct SWIFT USD wire transfer or USDC.",
+        cta: "Request free preview",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%20AI%20DevTools%20Redesign",
+        external: false,
       },
     },
     salon: {
@@ -120,19 +120,19 @@
         external: true,
       },
       en: {
-        kicker: "Beauty Salons & Barbershops",
-        heading: "Editorial service menu replacing cluttered link-in-bio pages",
-        desc: "A fast mobile experience where clients browse treatments, check exact prices, and book directly on WhatsApp in one tap.",
+        kicker: "B2B Cloud & Infrastructure",
+        heading: "Enterprise-grade visual weight without six-week agency timelines",
+        desc: "Sharp sculptural WebGL hero, clear pricing table, and interactive scope logic so technical buyers book a demo or start immediately.",
         items: [
-          "Clean categorized menu for hair, nails, brows, and styling",
-          "Direct WhatsApp booking button without third-party booking fees",
-          "Fast mobile layout tailored to Instagram traffic",
+          "Bespoke high-contrast design system with zero generic SaaS templates",
+          "Interactive product calculators and clean proof tables",
+          "Complete structured SoftwareApplication and FAQPage JSON-LD",
         ],
-        price: "5,000 - 15,000 KGS",
-        meta: "24-hour delivery. Local settlement after first-fold preview.",
-        cta: "Message on WhatsApp",
-        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a beauty salon website preview from AKSI")}`,
-        external: true,
+        price: "$500 to $900",
+        meta: "72-hour turnaround. Direct SWIFT USD wire transfer.",
+        cta: "Request free preview",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%20B2B%20Cloud%20Redesign",
+        external: false,
       },
     },
     auto: {
@@ -152,19 +152,19 @@
         external: true,
       },
       en: {
-        kicker: "Auto Detailing & Service Bays",
-        heading: "Interactive car-class pricing calculator that drives bay bookings",
-        desc: "Drivers pick their vehicle class and package (interior, polish, PPF) to see instant pricing and message straight to reserve a slot.",
+        kicker: "Web3, Protocols & Fintech",
+        heading: "Real-time 3D WebGL launch pages with instant crypto settlement",
+        desc: "Custom raymarched 3D visuals, crisp dark-to-light contrast, and ultra-fast static builds ready for token or protocol announcements.",
         items: [
-          "Live interactive pricing matrix just like the demo above",
-          "Clear service packages with turnaround times and guarantees",
-          "AutoRepair JSON-LD search schema and direct map routing",
+          "Custom real-time 60fps WebGL hero sculpture tuned to your brand",
+          "Zero heavy third-party bundles, sub-second mobile paint speed",
+          "Instant settlement via USDC (Base or Solana) or USDT TRC-20",
         ],
-        price: "6,000 - 15,000 KGS",
-        meta: "24-hour standard delivery, up to 72 hours for custom 3D configurator.",
-        cta: "Message on WhatsApp",
-        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a detailing website with calculator from AKSI")}`,
-        external: true,
+        price: "$450 to $900",
+        meta: "72-hour sprint. Settle directly in USDC or USDT TRC-20.",
+        cta: "Request free preview",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%20Web3%20Launch%20Site",
+        external: false,
       },
     },
     cafe: {
@@ -184,19 +184,19 @@
         external: true,
       },
       en: {
-        kicker: "Cafes, Coffee Shops & Delivery",
-        heading: "Instant QR menu and direct WhatsApp ordering with zero fees",
-        desc: "Guests scan a table QR code and browse a crisp menu in under a second, or send delivery orders straight to WhatsApp with no platform cut.",
+        kicker: "Consumer & iOS / Android Apps",
+        heading: "Apple-grade product showcase pages built for App Store conversion",
+        desc: "Kinetic scroll-scrubbed headlines, smooth GSAP choreography, and clean mobile framing that makes your app look flagship before download.",
         items: [
-          "Fast mobile menu organized by drinks, food, and combos",
-          "Direct table booking and delivery orders straight into WhatsApp",
-          "Zero monthly SaaS subscriptions or marketplace commissions",
+          "Apple-inspired black-to-white narrative rhythm with GSAP motion",
+          "Zero-lag 390px mobile layout tuned for social and TikTok clicks",
+          "Full MobileApplication schema and clean Open Graph share cards",
         ],
-        price: "5,000 - 15,000 KGS",
-        meta: "24-hour turnaround. Clean self-owned static code.",
-        cta: "Message on WhatsApp",
-        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a QR menu and cafe website from AKSI")}`,
-        external: true,
+        price: "$350 to $750",
+        meta: "48 to 72 hours. USDC, USDT TRC-20, or SWIFT USD.",
+        cta: "Request free preview",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%20Mobile%20App%20Landing",
+        external: false,
       },
     },
     courses: {
@@ -216,19 +216,19 @@
         external: true,
       },
       en: {
-        kicker: "Courses, Tutors & Training Schools",
-        heading: "Focused enrollment landing page built to fill cohorts",
-        desc: "Students and parents see the curriculum, schedule, and tuition clearly and reserve a free trial class straight via WhatsApp.",
+        kicker: "24-Hour GEO & CRO Fix Pack",
+        heading: "Drop-in AI search and conversion fixes without changing your stack",
+        desc: "Already have a site? We audit your initial HTML and ship ready-to-paste /llms.txt, JSON-LD, meta tags, and rewritten first-fold copy in 24 hours.",
         items: [
-          "Module-by-module syllabus, class schedule, and clear pricing",
-          "One-tap trial class signup routed straight to WhatsApp",
-          "Structured Course JSON-LD markup for local Google search",
+          "Full HTML & GEO scorecard with exact code diffs (like RustForge)",
+          "Custom /llms.txt, validated JSON-LD, and social og:image setup",
+          "Zero repo or CMS credentials required, 15-minute install guide",
         ],
-        price: "5,000 - 15,000 KGS",
-        meta: "24-hour delivery. Preview first, settle after approval.",
-        cta: "Message on WhatsApp",
-        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a course landing page preview from AKSI")}`,
-        external: true,
+        price: "$49",
+        meta: "24-hour delivery. Settle in USDC (Base or Solana) or USDT TRC-20.",
+        cta: "Order $49 Fix Pack",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%2049%20GEO%20Fix%20Pack",
+        external: false,
       },
     },
   };
@@ -319,9 +319,12 @@
         el.removeAttribute("rel");
       }
     });
+    const secContact = document.getElementById("footer-secondary-contact");
+    if (secContact) secContact.hidden = !isRu;
+
     renderManifestoWords();
     updateCalc(false);
-    renderNiche(isRu && currentNiche === "saas" ? "dental" : currentNiche, false);
+    renderNiche(isRu && currentNiche === "saas" ? "dental" : (!isRu ? "saas" : currentNiche), false);
 
     const url = new URL(window.location.href);
     if (isRu) url.searchParams.set("lang", "ru");
@@ -358,22 +361,27 @@
   }
   window.addEventListener("scroll", updateManifestoLit, { passive: true });
 
-  // 5. Live Automotive Detailing Matrix Calculator + Dynamic WhatsApp CTA
-  const PRICES = {
+  // 5. Dual-Market Live Estimator (US USD Sprint Estimator in EN, Bishkek Detailing Som Calculator in RU)
+  const PRICES_RU = {
     sedan: { wash: 5500, polish: 9000, ppf: 22000 },
     suv: { wash: 7000, polish: 11500, ppf: 26000 },
     jeep: { wash: 8500, polish: 14000, ppf: 32000 },
   };
-  const CLASS_LABELS = { sedan: "Седан", suv: "Кроссовер", jeep: "Внедорожник" };
-  const SVC_LABELS = { wash: "Химчистка", polish: "Полировка", ppf: "Бронепленка" };
-  const TIMES = {
-    wash: { ru: "Готово за 5 часов", en: "Ready in 5 hours" },
-    polish: { ru: "Готово за 1 день", en: "Ready in 1 day" },
-    ppf: { ru: "Готово за 2 дня", en: "Ready in 2 days" },
+  const PRICES_EN = {
+    sedan: { wash: 49, polish: 99, ppf: 149 },
+    suv: { wash: 350, polish: 500, ppf: 650 },
+    jeep: { wash: 600, polish: 750, ppf: 900 },
   };
+  const CLASS_LABELS_RU = { sedan: "Седан", suv: "Кроссовер", jeep: "Внедорожник" };
+  const SVC_LABELS_RU = { wash: "Химчистка", polish: "Полировка", ppf: "Бронепленка" };
+  const CLASS_LABELS_EN = { sedan: "GEO Fix Pack", suv: "Landing Rebuild", jeep: "3D Flagship" };
+  const SVC_LABELS_EN = { wash: "Core Markup", polish: "Interactive UI", ppf: "WebGL + Motion" };
+  const TIMES_RU = { wash: "Готово за 5 часов", polish: "Готово за 1 день", ppf: "Готово за 2 дня" };
+  const TIMES_EN = { sedan: "Delivered in 24 hours", suv: "Delivered in 48 hours", jeep: "Delivered in 72 hours" };
+
   let selectedClass = "sedan";
   let selectedSvc = "wash";
-  let displayedSom = 5500;
+  let displayedVal = 49;
   let rollRaf = 0;
 
   const classBtns = document.querySelectorAll("[data-car-class]");
@@ -382,45 +390,47 @@
   const timeOut = document.getElementById("calc-time");
   const calcWaBtn = document.getElementById("calc-wa-btn");
 
-  function formatSom(val) {
+  function formatMoney(val) {
     const isRu = document.documentElement.lang === "ru";
-    const num = Math.round(val).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0");
-    return `${num} ${isRu ? "сом" : "KGS"}`;
+    const num = Math.round(val).toString().replace(/\B(?=(\d{3})+(?!\d))/g, isRu ? "\u00A0" : ",");
+    return isRu ? `${num}\u00A0сом` : `$${num}`;
   }
 
   function updateCalc(animate = true) {
-    const target = PRICES[selectedClass][selectedSvc];
     const isRu = document.documentElement.lang === "ru";
+    const target = isRu ? PRICES_RU[selectedClass][selectedSvc] : PRICES_EN[selectedClass][selectedSvc];
 
     if (calcWaBtn) {
       if (isRu) {
-        const msg = `Здравствуйте, хочу такой же сайт с живым калькулятором для своего бизнеса (пример: ${CLASS_LABELS[selectedClass]}, ${SVC_LABELS[selectedSvc]} - ${target} сом)`;
+        const msg = `Здравствуйте, хочу такой же сайт с живым калькулятором для своего бизнеса (пример: ${CLASS_LABELS_RU[selectedClass]}, ${SVC_LABELS_RU[selectedSvc]} - ${target} сом)`;
         calcWaBtn.setAttribute("href", `${WA_BASE}?text=${encodeURIComponent(msg)}`);
         calcWaBtn.setAttribute("target", "_blank");
         calcWaBtn.setAttribute("rel", "noopener noreferrer");
       } else {
-        calcWaBtn.setAttribute("href", "mailto:oljobaevsayan@gmail.com?subject=AKSI%20Interactive%20Calculator%20Website");
+        const subj = `AKSI Estimate: ${CLASS_LABELS_EN[selectedClass]} + ${SVC_LABELS_EN[selectedSvc]} ($${target})`;
+        const body = `My Website URL: \nSelected scope: ${CLASS_LABELS_EN[selectedClass]} / ${SVC_LABELS_EN[selectedSvc]} ($${target})`;
+        calcWaBtn.setAttribute("href", `mailto:oljobaevsayan@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`);
         calcWaBtn.removeAttribute("target");
         calcWaBtn.removeAttribute("rel");
       }
     }
 
     if (timeOut) {
-      timeOut.textContent = isRu ? TIMES[selectedSvc].ru : TIMES[selectedSvc].en;
+      timeOut.textContent = isRu ? TIMES_RU[selectedSvc] : TIMES_EN[selectedClass];
       if (animate && hasGsap && !reduced) {
         window.gsap.fromTo(timeOut, { y: 6, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "power2.out" });
       }
     }
     if (!priceOut) return;
 
-    if (!animate || reduced || displayedSom === target) {
-      displayedSom = target;
-      priceOut.textContent = formatSom(target);
+    if (!animate || reduced || displayedVal === target) {
+      displayedVal = target;
+      priceOut.textContent = formatMoney(target);
       return;
     }
 
     cancelAnimationFrame(rollRaf);
-    const from = displayedSom;
+    const from = displayedVal;
     const startTs = performance.now();
     const dur = 380;
 
@@ -431,10 +441,10 @@
     function step(now) {
       const p = Math.min(1, (now - startTs) / dur);
       const eased = 1 - Math.pow(1 - p, 3);
-      displayedSom = from + (target - from) * eased;
-      priceOut.textContent = formatSom(displayedSom);
+      displayedVal = from + (target - from) * eased;
+      priceOut.textContent = formatMoney(displayedVal);
       if (p < 1) rollRaf = requestAnimationFrame(step);
-      else displayedSom = target;
+      else displayedVal = target;
     }
     rollRaf = requestAnimationFrame(step);
   }
