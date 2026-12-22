@@ -35,10 +35,12 @@
   window.addEventListener("scroll", updateScrollChrome, { passive: true });
   window.addEventListener("resize", updateScrollChrome, { passive: true });
 
-  // 2. Language Switcher (EN default, ?lang=ru for Bishkek)
+  // 2. Language Switcher (EN default, ?lang=ru for Bishkek + dynamic WhatsApp hrefs)
   const langBtns = document.querySelectorAll("[data-lang-btn]");
   const i18nEls = document.querySelectorAll("[data-ru]");
+  const i18nHrefs = document.querySelectorAll("[data-href-ru]");
   i18nEls.forEach((el) => { el.dataset.en = el.textContent; });
+  i18nHrefs.forEach((el) => { el.dataset.hrefEn = el.getAttribute("href") || ""; });
 
   function renderManifestoWords() {
     const el = document.getElementById("manifesto-text");
@@ -54,6 +56,17 @@
     langBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.langBtn === (isRu ? "ru" : "en"))));
     i18nEls.forEach((el) => {
       el.textContent = isRu ? el.dataset.ru : el.dataset.en;
+    });
+    i18nHrefs.forEach((el) => {
+      if (isRu) {
+        el.setAttribute("href", el.dataset.hrefRu);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      } else {
+        el.setAttribute("href", el.dataset.hrefEn);
+        el.removeAttribute("target");
+        el.removeAttribute("rel");
+      }
     });
     renderManifestoWords();
     updateCalc(false);
@@ -245,12 +258,12 @@
         clearProps: "transform,opacity",
       }, 0.16)
       .from(".chrome-hero__lead, .chrome-hero__actions > *", {
-        y: 26,
+        y: 22,
         opacity: 0,
-        duration: 0.78,
-        stagger: 0.1,
+        duration: 0.62,
+        stagger: 0.08,
         clearProps: "transform,opacity",
-      }, 0.34);
+      }, 0.24);
 
     if (!hasST) return;
 

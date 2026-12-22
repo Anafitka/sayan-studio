@@ -1,5 +1,5 @@
 /* AKSI Studio Design System: Sculptural 3D Chrome + High-Contrast Gallery White */
-@import url("./tokens.css?v=7");
+@import url("./tokens.css?v=8");
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -673,8 +673,15 @@ img, svg, canvas { display: block; max-width: 100%; }
   margin-bottom: 24px;
 }
 
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
 .footer-email {
-  font-size: clamp(1.2rem, 2.6vw, 2rem);
+  font-size: clamp(1.2rem, 2.5vw, 1.85rem);
   font-weight: 600;
   letter-spacing: -0.03em;
   border-bottom: 1px solid var(--dark-line);
@@ -682,7 +689,11 @@ img, svg, canvas { display: block; max-width: 100%; }
   display: inline-block;
   transition: border-color 0.18s var(--ease-out);
 }
-.footer-email:hover { border-bottom-color: var(--dark-ink); }
+.footer-email--sub {
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  color: var(--dark-ink-2);
+}
+.footer-email:hover { border-bottom-color: var(--dark-ink); color: var(--dark-ink); }
 
 .studio-facts {
   display: grid;
