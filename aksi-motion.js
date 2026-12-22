@@ -1,9 +1,11 @@
-/* AKSI Studio Motion v7: GSAP 3.15 ScrollTrigger Choreography, Rolling Odometer, Magnetic Buttons & Giant AKSI Wave */
+/* AKSI Studio Motion v10: Unified Single-Page 6-Niche Explorer, Dynamic WhatsApp CTAs, Rolling Counter & GSAP Choreography */
 (() => {
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hasGsap = typeof window.gsap !== "undefined";
   const hasST = hasGsap && typeof window.ScrollTrigger !== "undefined";
   if (hasST) window.gsap.registerPlugin(window.ScrollTrigger);
+
+  const WA_BASE = "https://wa.me/996502787928";
 
   // 1. Adaptive Navbar Contrast + Kinetic Scroll Progress Hairline
   const nav = document.getElementById("site-nav");
@@ -35,7 +37,256 @@
   window.addEventListener("scroll", updateScrollChrome, { passive: true });
   window.addEventListener("resize", updateScrollChrome, { passive: true });
 
-  // 2. Language Switcher (EN default, ?lang=ru for Bishkek + dynamic WhatsApp hrefs)
+  // 2. Unified 6-Niche Data & Switcher (All inside the one flagship page!)
+  const NICHES = {
+    saas: {
+      ru: {
+        kicker: "Стартапы и IT-проекты",
+        heading: "Флагманский лендинг и разметка для Google и ChatGPT",
+        desc: "Собираем быстрый сайт с 3D-графикой, четким оффером и полным набором технических файлов для выдачи в поиске и ИИ-ассистентах.",
+        items: [
+          "Индивидуальный дизайн с 3D-анимацией без конструкторов",
+          "Готовый файл /llms.txt, JSON-LD схемы и серверный H1",
+          "Чистый легкий код, который открывается моментально с телефона",
+        ],
+        price: "20 000 - 45 000 сом",
+        meta: "Срок 24-72 часа. Оплата на O!Bank, О!Деньги или MBank после превью.",
+        cta: "Обсудить проект в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, нужен сайт для IT-проекта или стартапа (AKSI)")}`,
+        external: true,
+      },
+      en: {
+        kicker: "US & Global SaaS",
+        heading: "Flagship SaaS landing page and AI search GEO",
+        desc: "Built for Show HN and Product Hunt launches. Real-time 3D craft, crisp copy hierarchy, and full citation files for ChatGPT and Perplexity.",
+        items: [
+          "First-fold clarity tested across desktop and 390px mobile",
+          "Custom /llms.txt, validated JSON-LD, and SSR H1 verification",
+          "Self-contained code shipped without needing CMS or repo access",
+        ],
+        price: "$49 / $350 to $900",
+        meta: "24 hours for Fix Pack, 72 hours for full flagship rebuild. USDC, USDT TRC-20, or SWIFT USD.",
+        cta: "Request free audit",
+        href: "mailto:oljobaevsayan@gmail.com?subject=AKSI%20SaaS%20Inquiry",
+        external: false,
+      },
+    },
+    dental: {
+      ru: {
+        kicker: "Стоматологии и клиники Бишкека",
+        heading: "Спокойный сайт клиники с записью в WhatsApp за 1 клик",
+        desc: "Пациенты из 2GIS и Google за 10 секунд видят понятный прайс в сомах, врачей, маршрут и сразу записываются на осмотр без звонков.",
+        items: [
+          "Понятный прайс в сомах: осмотр, чистка AirFlow, лечение, имплантация",
+          "Кнопка WhatsApp с готовым текстом записи на бесплатную консультацию",
+          "Разметка Dentist JSON-LD и интеграция с точкой в 2GIS",
+        ],
+        price: "5 000 - 15 000 сом",
+        meta: "Готовность за 24 часа. Сначала показываем эскиз клиники, потом оплата на O!Bank или MBank.",
+        cta: "Эскиз для клиники в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, хочу бесплатный эскиз сайта для клиники или стоматологии")}`,
+        external: true,
+      },
+      en: {
+        kicker: "Clinics & Dental Practices",
+        heading: "Calm clinic site with transparent pricing and one-tap booking",
+        desc: "Patients check service prices, doctors, and directions in ten seconds and book straight via WhatsApp without calling reception.",
+        items: [
+          "Clean structured price list for cleaning, exams, and treatments",
+          "One-tap WhatsApp booking button with prefilled consultation message",
+          "Local Dentist JSON-LD markup and map route integration",
+        ],
+        price: "5,000 - 15,000 KGS",
+        meta: "24-hour delivery. Preview first, settle via O!Bank, O!Dengi, or MBank.",
+        cta: "Message on WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a clinic website preview from AKSI")}`,
+        external: true,
+      },
+    },
+    salon: {
+      ru: {
+        kicker: "Салоны красоты и барбершопы",
+        heading: "Стильное меню услуг вместо неудобных скринов в Instagram",
+        desc: "Красивый мобильный сайт вместо шаблонного Taplink: клиент сразу видит цены на маникюр, брови, стрижки и записывается к мастеру.",
+        items: [
+          "Аккуратный прайс-лист по категориям услуг с быстрой загрузкой",
+          "Мгновенный переход в WhatsApp на запись к выбранному мастеру",
+          "Стильная подача работ и адрес с кнопкой маршрута в 2GIS",
+        ],
+        price: "5 000 - 15 000 сом",
+        meta: "Готовность за 24 часа. Оплата в сомах на O!Bank, О!Деньги или MBank.",
+        cta: "Эскиз для салона в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, хочу бесплатный эскиз сайта для салона красоты")}`,
+        external: true,
+      },
+      en: {
+        kicker: "Beauty Salons & Barbershops",
+        heading: "Editorial service menu replacing cluttered link-in-bio pages",
+        desc: "A fast mobile experience where clients browse treatments, check exact prices, and book directly on WhatsApp in one tap.",
+        items: [
+          "Clean categorized menu for hair, nails, brows, and styling",
+          "Direct WhatsApp booking button without third-party booking fees",
+          "Fast mobile layout tailored to Instagram traffic",
+        ],
+        price: "5,000 - 15,000 KGS",
+        meta: "24-hour delivery. Local settlement after first-fold preview.",
+        cta: "Message on WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a beauty salon website preview from AKSI")}`,
+        external: true,
+      },
+    },
+    auto: {
+      ru: {
+        kicker: "Детейлинг-центры, СТО и автомойки",
+        heading: "Сайт с живым калькулятором цены по классу автомобиля",
+        desc: "Владельцы авто сами выбирают седан, кроссовер или внедорожник, нажимают на химчистку, полировку или пленку и сразу пишут на запись.",
+        items: [
+          "Интерактивный калькулятор цены как в блоке выше прямо на вашем сайте",
+          "Готовые пакеты на химчистку, полировку, керамику и бронепленку",
+          "Разметка AutoRepair для Google, график работы бокса и карта 2GIS",
+        ],
+        price: "6 000 - 15 000 сом",
+        meta: "Готовность 24 часа (с калькулятором и 3D-эффектами до 72 часов).",
+        cta: "Эскиз для детейлинга в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, хочу сайт для детейлинга или автосервиса с калькулятором")}`,
+        external: true,
+      },
+      en: {
+        kicker: "Auto Detailing & Service Bays",
+        heading: "Interactive car-class pricing calculator that drives bay bookings",
+        desc: "Drivers pick their vehicle class and package (interior, polish, PPF) to see instant pricing and message straight to reserve a slot.",
+        items: [
+          "Live interactive pricing matrix just like the demo above",
+          "Clear service packages with turnaround times and guarantees",
+          "AutoRepair JSON-LD search schema and direct map routing",
+        ],
+        price: "6,000 - 15,000 KGS",
+        meta: "24-hour standard delivery, up to 72 hours for custom 3D configurator.",
+        cta: "Message on WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a detailing website with calculator from AKSI")}`,
+        external: true,
+      },
+    },
+    cafe: {
+      ru: {
+        kicker: "Кафе, кофейни и доставка еды",
+        heading: "Быстрое QR-меню и сайт доставки без комиссий агрегаторов",
+        desc: "Гости открывают меню по QR-коду за секунду без скачивания приложений, а заказы на доставку падают сразу к вам в WhatsApp без процентов.",
+        items: [
+          "Молниеносное мобильное меню по категориям с ценами в сомах",
+          "Заказ столика или доставки напрямую в WhatsApp без посредников",
+          "Никакой ежемесячной абонентской платы конструкторам",
+        ],
+        price: "5 000 - 15 000 сом",
+        meta: "Готовность за 24 часа. Полностью ваш код без ежемесячных подписок.",
+        cta: "Заказать QR-меню в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, хочу сайт и онлайн QR-меню для кафе или доставки")}`,
+        external: true,
+      },
+      en: {
+        kicker: "Cafes, Coffee Shops & Delivery",
+        heading: "Instant QR menu and direct WhatsApp ordering with zero fees",
+        desc: "Guests scan a table QR code and browse a crisp menu in under a second, or send delivery orders straight to WhatsApp with no platform cut.",
+        items: [
+          "Fast mobile menu organized by drinks, food, and combos",
+          "Direct table booking and delivery orders straight into WhatsApp",
+          "Zero monthly SaaS subscriptions or marketplace commissions",
+        ],
+        price: "5,000 - 15,000 KGS",
+        meta: "24-hour turnaround. Clean self-owned static code.",
+        cta: "Message on WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a QR menu and cafe website from AKSI")}`,
+        external: true,
+      },
+    },
+    courses: {
+      ru: {
+        kicker: "Языковые курсы, ОРТ и IT-школы",
+        heading: "Четкая страница набора групп и записи на пробный урок",
+        desc: "Родители и ученики за минуту понимают программу, расписание, стоимость обучения в сомах и записываются на бесплатный пробный урок.",
+        items: [
+          "Программа курса по модулям, расписание и цены по тарифам",
+          "Кнопка записи на пробный урок сразу в ваш WhatsApp",
+          "SEO-оптимизация под запросы обучения и подготовки в Бишкеке",
+        ],
+        price: "5 000 - 15 000 сом",
+        meta: "Готовность за 24 часа. Оплата на O!Bank, О!Деньги или MBank после превью.",
+        cta: "Эскиз для курсов в WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Здравствуйте, хочу сайт для курсов или учебной школы")}`,
+        external: true,
+      },
+      en: {
+        kicker: "Courses, Tutors & Training Schools",
+        heading: "Focused enrollment landing page built to fill cohorts",
+        desc: "Students and parents see the curriculum, schedule, and tuition clearly and reserve a free trial class straight via WhatsApp.",
+        items: [
+          "Module-by-module syllabus, class schedule, and clear pricing",
+          "One-tap trial class signup routed straight to WhatsApp",
+          "Structured Course JSON-LD markup for local Google search",
+        ],
+        price: "5,000 - 15,000 KGS",
+        meta: "24-hour delivery. Preview first, settle after approval.",
+        cta: "Message on WhatsApp",
+        href: `${WA_BASE}?text=${encodeURIComponent("Hello, I want a course landing page preview from AKSI")}`,
+        external: true,
+      },
+    },
+  };
+
+  let currentNiche = "saas";
+  const nicheBtns = document.querySelectorAll("[data-niche-btn]");
+  const nicheStage = document.getElementById("niche-stage");
+
+  function renderNiche(id, animate = true) {
+    if (!NICHES[id] || !nicheStage) return;
+    currentNiche = id;
+    const lang = document.documentElement.lang === "ru" ? "ru" : "en";
+    const data = NICHES[id][lang];
+
+    nicheBtns.forEach((b) => {
+      const active = b.dataset.nicheBtn === id;
+      b.setAttribute("aria-selected", String(active));
+      b.tabIndex = active ? 0 : -1;
+    });
+
+    const kicker = document.getElementById("niche-kicker");
+    const heading = document.getElementById("niche-heading");
+    const desc = document.getElementById("niche-desc");
+    const list = document.getElementById("niche-list");
+    const price = document.getElementById("niche-price");
+    const meta = document.getElementById("niche-meta");
+    const cta = document.getElementById("niche-cta");
+
+    if (kicker) kicker.textContent = data.kicker;
+    if (heading) heading.textContent = data.heading;
+    if (desc) desc.textContent = data.desc;
+    if (list) list.innerHTML = data.items.map((item) => `<li>${item}</li>`).join("");
+    if (price) price.textContent = data.price;
+    if (meta) meta.textContent = data.meta;
+    if (cta) {
+      cta.textContent = data.cta;
+      cta.setAttribute("href", data.href);
+      if (data.external) {
+        cta.setAttribute("target", "_blank");
+        cta.setAttribute("rel", "noopener noreferrer");
+      } else {
+        cta.removeAttribute("target");
+        cta.removeAttribute("rel");
+      }
+    }
+
+    if (animate && hasGsap && !reduced) {
+      window.gsap.fromTo(
+        nicheStage.children,
+        { y: 14, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.42, stagger: 0.06, ease: "power3.out", clearProps: "transform,opacity" }
+      );
+    }
+  }
+
+  nicheBtns.forEach((b) => b.addEventListener("click", () => renderNiche(b.dataset.nicheBtn, true)));
+
+  // 3. Language Switcher (EN default, ?lang=ru for Bishkek + dynamic WhatsApp hrefs)
   const langBtns = document.querySelectorAll("[data-lang-btn]");
   const i18nEls = document.querySelectorAll("[data-ru]");
   const i18nHrefs = document.querySelectorAll("[data-href-ru]");
@@ -70,6 +321,7 @@
     });
     renderManifestoWords();
     updateCalc(false);
+    renderNiche(isRu && currentNiche === "saas" ? "dental" : currentNiche, false);
 
     const url = new URL(window.location.href);
     if (isRu) url.searchParams.set("lang", "ru");
@@ -80,7 +332,7 @@
 
   langBtns.forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.langBtn)));
 
-  // 3. Apple Keynote Scroll-Scrubbed Word Illumination + Lift
+  // 4. Apple Keynote Scroll-Scrubbed Word Illumination + Lift
   let manifestoWords = [];
   function setupManifestoScroll() {
     manifestoWords = [...document.querySelectorAll(".m-word")];
@@ -106,12 +358,14 @@
   }
   window.addEventListener("scroll", updateManifestoLit, { passive: true });
 
-  // 4. Live Automotive Detailing Matrix Calculator with Smooth Rolling Odometer
+  // 5. Live Automotive Detailing Matrix Calculator + Dynamic WhatsApp CTA
   const PRICES = {
     sedan: { wash: 5500, polish: 9000, ppf: 22000 },
     suv: { wash: 7000, polish: 11500, ppf: 26000 },
     jeep: { wash: 8500, polish: 14000, ppf: 32000 },
   };
+  const CLASS_LABELS = { sedan: "Седан", suv: "Кроссовер", jeep: "Внедорожник" };
+  const SVC_LABELS = { wash: "Химчистка", polish: "Полировка", ppf: "Бронепленка" };
   const TIMES = {
     wash: { ru: "Готово за 5 часов", en: "Ready in 5 hours" },
     polish: { ru: "Готово за 1 день", en: "Ready in 1 day" },
@@ -126,6 +380,7 @@
   const svcBtns = document.querySelectorAll("[data-car-svc]");
   const priceOut = document.getElementById("calc-price");
   const timeOut = document.getElementById("calc-time");
+  const calcWaBtn = document.getElementById("calc-wa-btn");
 
   function formatSom(val) {
     const isRu = document.documentElement.lang === "ru";
@@ -136,6 +391,20 @@
   function updateCalc(animate = true) {
     const target = PRICES[selectedClass][selectedSvc];
     const isRu = document.documentElement.lang === "ru";
+
+    if (calcWaBtn) {
+      if (isRu) {
+        const msg = `Здравствуйте, хочу такой же сайт с живым калькулятором для своего бизнеса (пример: ${CLASS_LABELS[selectedClass]}, ${SVC_LABELS[selectedSvc]} - ${target} сом)`;
+        calcWaBtn.setAttribute("href", `${WA_BASE}?text=${encodeURIComponent(msg)}`);
+        calcWaBtn.setAttribute("target", "_blank");
+        calcWaBtn.setAttribute("rel", "noopener noreferrer");
+      } else {
+        calcWaBtn.setAttribute("href", "mailto:oljobaevsayan@gmail.com?subject=AKSI%20Interactive%20Calculator%20Website");
+        calcWaBtn.removeAttribute("target");
+        calcWaBtn.removeAttribute("rel");
+      }
+    }
+
     if (timeOut) {
       timeOut.textContent = isRu ? TIMES[selectedSvc].ru : TIMES[selectedSvc].en;
       if (animate && hasGsap && !reduced) {
@@ -186,7 +455,7 @@
     });
   });
 
-  // 5. RustForge Proof Tabs with Staggered Row Entrance
+  // 6. RustForge Proof Tabs with Staggered Row Entrance
   document.querySelectorAll("[data-tabs]").forEach((group) => {
     const tabs = group.querySelectorAll('[role="tab"]');
     tabs.forEach((tab) => {
@@ -212,7 +481,7 @@
     });
   });
 
-  // 6. Monochrome Titanium Sheen on Detailing Card + Magnetic Buttons (Desktop pointer)
+  // 7. Monochrome Titanium Sheen on Detailing Card + Magnetic Buttons (Desktop)
   if (!reduced) {
     const autoCard = document.querySelector(".work-auto");
     if (autoCard) {
@@ -238,11 +507,10 @@
     }
   }
 
-  // 7. GSAP Cinema Intro + ScrollTrigger Choreography + Monumental AKSI Wave
+  // 8. GSAP Cinema Intro + ScrollTrigger Choreography + Monumental AKSI Wave
   function setupGsapChoreography() {
     if (!hasGsap || reduced) return;
 
-    // Opening hero cinema timeline
     const tl = window.gsap.timeline({ defaults: { ease: "power4.out" } });
     tl.from("#site-nav .site-nav__inner > *", {
       y: -18,
@@ -267,7 +535,6 @@
 
     if (!hasST) return;
 
-    // Section headers smooth rise
     document.querySelectorAll(".section-head").forEach((el) => {
       window.gsap.from(el.children, {
         y: 36,
@@ -280,8 +547,7 @@
       });
     });
 
-    // Interactive works + subpage workflow cards smooth architectural scale + elevation entrance
-    document.querySelectorAll(".work-auto, .work-card, .workflow-list li, .rails-sheet").forEach((card, idx) => {
+    document.querySelectorAll(".work-auto, .work-card, .niche-stage, .workflow-list li, .rails-sheet").forEach((card, idx) => {
       window.gsap.from(card, {
         y: 48,
         scale: 0.965,
@@ -294,35 +560,19 @@
       });
     });
 
-    // Subpage pricing table rows cascade
-    const subRows = document.querySelectorAll(".pricing-table tbody tr");
-    if (subRows.length) {
-      window.gsap.from(subRows, {
-        y: 24,
-        opacity: 0,
-        duration: 0.72,
-        stagger: 0.1,
-        ease: "power3.out",
-        clearProps: "transform,opacity",
-        scrollTrigger: { trigger: ".pricing-table", start: "top 90%", once: true },
-      });
-    }
-
-    // Pricing rows staggered crisp cascade
-    const priceRows = document.querySelectorAll(".price-row");
+    const priceRows = document.querySelectorAll(".price-row, .pricing-table tbody tr");
     if (priceRows.length) {
       window.gsap.from(priceRows, {
-        y: 32,
+        y: 28,
         opacity: 0,
-        duration: 0.78,
-        stagger: 0.14,
+        duration: 0.75,
+        stagger: 0.12,
         ease: "power3.out",
         clearProps: "transform,opacity",
-        scrollTrigger: { trigger: ".price-list", start: "top 88%", once: true },
+        scrollTrigger: { trigger: priceRows[0].parentElement, start: "top 88%", once: true },
       });
     }
 
-    // Settlement bar + footer top
     document.querySelectorAll(".settlement-bar, .footer-top > *").forEach((el) => {
       window.gsap.from(el, {
         y: 28,
@@ -334,7 +584,6 @@
       });
     });
 
-    // Monumental edge-to-edge AKSI letters staggered scroll-scrub wave!
     const giantChars = document.querySelectorAll(".giant-char");
     if (giantChars.length) {
       window.gsap.from(giantChars, {
@@ -358,6 +607,7 @@
   } else {
     renderManifestoWords();
     updateCalc(false);
+    renderNiche("saas", false);
   }
   updateScrollChrome();
   setupGsapChoreography();
