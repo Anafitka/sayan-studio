@@ -1,0 +1,22 @@
+# Sayan Studio
+
+> Calm, bespoke landing page redesigns and AI-search GEO engineering for US indie SaaS startups and local businesses in Bishkek, Kyrgyzstan.
+
+## Services & Pricing
+- GEO + CRO Fix Pack (US/Global): $49 one-time, 24-hour delivery (custom /llms.txt, validated JSON-LD, rewritten hero copy, zero CMS access needed).
+- SaaS Landing Page Redesign (US/Global): $350 to $900, 72-hour delivery (bespoke design system, interactive visual, full GEO markup).
+- Local Business Mini-Sites (Bishkek / Kyrgyzstan): 5,000 to 15,000 KGS, 24-hour delivery (mobile-first pricing, WhatsApp booking button, Google SEO).
+
+## Pages
+- [Home](https://anafitka.github.io/sayan-studio/): Studio overview, RustForge Show HN case, and pricing
+- [SaaS Landing Redesign (EN)](https://anafitka.github.io/sayan-studio/saas-landing-redesign.html): Redesigns and GEO Fix Packs for US startups
+- [Landing Pages in Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/lending-bishkek.html): Hub for local businesses in Bishkek and Kyrgyzstan
+- [Dentistry Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/stomatologiya-bishkek.html)
+- [Beauty Salon Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/salon-krasoty-bishkek.html)
+- [Auto Service & Detailing Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/avtoservis-bishkek.html)
+- [Cafe & Delivery QR Menu Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/kafe-dostavka-bishkek.html)
+- [Courses & Tutors Websites Bishkek (RU)](https://anafitka.github.io/sayan-studio/ru/kursy-bishkek.html)
+
+## Contact
+- Email: oljobaevsayan@gmail.com
+- Location: Bishkek, Kyrgyzstan (UTC+6)

@@ -1,0 +1,966 @@
+/* Hallmark · shape: Narrative Workflow · genre: modern-minimal · theme: Coral (deal 1/3, seed sayan-studio-calm-luxury-605e·0979af03·2026-12-22·r0) · job: hire · draw: b4728f
+ * hero: Stage · nav: slab · footer: letter close · imagery: the product · signature: interactive isometric four-layer Hairline stack on cotton stock
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R5 V5 · weakest: S, hero visual risked reading generic; replaced decorative geometry with an interactive four-layer landing and GEO architecture stack */
+@import url("./tokens.css");
+@import url("./base.css");
+
+/* Skip link */
+.skip {
+  position: absolute;
+  left: var(--space-md);
+  top: calc(-1 * var(--space-3xl));
+  z-index: var(--z-toast);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-input);
+  background: var(--color-board);
+  color: var(--color-board-type);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+.skip:focus-visible {
+  top: var(--space-md);
+}
+
+/* Surfaces: Coral felt desk and cotton stock */
+.desk {
+  background-color: var(--color-desk);
+  background-image:
+    radial-gradient(85% 110% at 0% 25%, var(--color-cotton), transparent 62%),
+    var(--tex-desk);
+}
+
+.stock {
+  background-color: var(--color-cotton);
+  background-image:
+    linear-gradient(102deg, var(--color-cotton), transparent 48%),
+    var(--tex-cotton);
+  color: var(--color-print);
+  border-radius: var(--radius-stock);
+  box-shadow: var(--edge-stock), var(--cast-stock);
+}
+
+.fig {
+  font-family: var(--font-outlier);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Navigation: slab bar on felt desk */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky-nav);
+  background-color: var(--color-desk);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.site-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  min-height: 68px;
+}
+
+.wordmark {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: var(--color-ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.site-nav__links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-ink-2);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--dur-short) var(--ease-out);
+}
+
+.site-nav__links a:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-2);
+}
+
+.site-nav__tools {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}
+
+/* Grooved segmented control */
+.groove {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2xs);
+  border-radius: var(--radius-stock);
+  background-color: var(--color-paper-2);
+  box-shadow: var(--press-groove);
+  gap: var(--space-3xs);
+}
+
+.groove__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--space-sm);
+  border: 0;
+  border-radius: var(--radius-input);
+  background: transparent;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out);
+}
+
+.groove__btn:hover {
+  color: var(--color-ink);
+}
+
+.groove__btn[aria-pressed="true"],
+.groove__btn[aria-selected="true"] {
+  background-color: var(--color-paper);
+  color: var(--color-print);
+  box-shadow: var(--edge-stock), var(--shadow-card);
+}
+
+.groove__btn:active {
+  transform: translateY(1px);
+}
+
+.groove__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.groove--large .groove__btn {
+  min-height: 44px;
+  padding: 0 var(--space-md);
+}
+
+/* Letterpress card buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 48px;
+  padding: 0 var(--space-lg);
+  border: 0;
+  border-radius: var(--radius-stock);
+  font-size: var(--text-md);
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--dur-short) var(--ease-out),
+    box-shadow var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out);
+}
+
+.btn--ink {
+  background-color: var(--color-board);
+  color: var(--color-board-type);
+  box-shadow: var(--cast-stock);
+}
+
+.btn--ink:hover {
+  background-color: var(--color-ink);
+  transform: translateY(-1px);
+  box-shadow: var(--cast-stock-lift);
+}
+
+.btn--card {
+  background-color: var(--color-paper);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  color: var(--color-print);
+  box-shadow: var(--edge-stock), var(--shadow-card);
+}
+
+.btn--card:hover {
+  background-color: var(--color-paper-2);
+  transform: translateY(-1px);
+  box-shadow: var(--edge-stock), var(--cast-stock);
+}
+
+.btn--nav {
+  min-height: 44px;
+  padding: 0 var(--space-md);
+  font-size: var(--text-sm);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-size: var(--text-md);
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule-2);
+  text-underline-offset: 0.2em;
+  white-space: nowrap;
+  transition: text-decoration-color var(--dur-short) var(--ease-out);
+}
+
+.text-link:hover {
+  text-decoration-color: var(--color-accent-2);
+}
+
+/* Section 1: Hero (Stage posture, optical vertical balance) */
+.hero {
+  display: grid;
+  align-content: center;
+  min-height: clamp(680px, calc(100svh - 68px), 860px);
+  padding-block: var(--space-xl) var(--space-2xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.hero__copy h1 {
+  max-width: 14ch;
+  font-size: clamp(2.6rem, 4.4vw + 0.5rem, 4.5rem);
+  line-height: 1.03;
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+}
+
+.hero__copy .lead {
+  color: var(--color-ink-2);
+  max-width: 38ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-xs);
+}
+
+/* Interactive Hairline Isometric Stage Card */
+.stage-card {
+  margin: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: clamp(420px, 64svh, 556px);
+  overflow: hidden;
+  padding: var(--space-md) var(--space-lg) var(--space-md);
+}
+
+.stage-card__canvas-wrap {
+  position: relative;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage-card canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.stage-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-sm);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.stage-card__readout {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stage-card__layers {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+}
+
+.layer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 var(--space-xs);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-input);
+  background: transparent;
+  color: var(--color-muted);
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    border-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out);
+}
+
+.layer-btn:hover {
+  border-color: var(--color-ink-2);
+  color: var(--color-ink);
+}
+
+.layer-btn[aria-pressed="true"] {
+  border-color: var(--color-accent-2);
+  color: var(--color-accent-2);
+  background-color: var(--color-paper);
+}
+
+.layer-btn:active {
+  transform: translateY(1px);
+}
+
+.layer-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Shared section structure and varied vertical rhythm */
+.section-case {
+  padding-block: var(--section-gap) 0;
+}
+
+.section-checker {
+  padding-block: var(--section-gap-l) 0;
+}
+
+.section-process {
+  padding-block: var(--section-gap-s) var(--section-gap);
+}
+
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--gap-columns);
+  align-items: end;
+  margin-bottom: var(--space-2xl);
+}
+
+.section-head__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.section-head__main .lead {
+  color: var(--color-ink-2);
+}
+
+.section-head__side {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+/* Section 2: RustForge Cotton Teardown Sheet */
+.case-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  overflow: hidden;
+}
+
+.case-sheet__ledger {
+  padding: var(--space-xl);
+}
+
+.case-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.case-table th {
+  padding: 0 var(--space-sm) var(--space-md) 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.case-table td {
+  padding: var(--space-md) var(--space-sm) var(--space-md) 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  font-size: var(--text-md);
+  color: var(--color-print);
+  vertical-align: top;
+}
+
+.case-table tbody tr:last-child td {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.case-table__key {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.case-table__val {
+  color: var(--color-ink-2);
+}
+
+.case-sheet__outcome {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  border-left: var(--rule-hair) solid var(--color-rule);
+}
+
+.case-sheet__stamp-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.case-sheet__domain {
+  font-family: var(--font-outlier);
+  font-size: var(--text-md);
+  color: var(--color-ink);
+}
+
+/* Coral pressed-ink stamp */
+.stamp-mark {
+  display: inline-block;
+  padding: var(--space-2xs) var(--space-sm);
+  border: 2px solid var(--color-paid);
+  border-radius: var(--radius-input);
+  color: var(--color-paid);
+  font-size: var(--text-md);
+  font-weight: 600;
+  line-height: 1.1;
+  transform: rotate(-3deg);
+}
+
+.case-sheet__metric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.case-sheet__figure {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 3.8vw, 3.75rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.case-sheet__summary {
+  color: var(--color-ink-2);
+  max-width: 38ch;
+}
+
+/* Section 3: Live Checker Well (Surface ladder rung: tinted well, no border) */
+.checker-well {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-columns);
+  padding: var(--space-xl);
+  border-radius: var(--radius-stock);
+  background-color: var(--color-paper-2);
+}
+
+.checker-well__meta {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.checker-score {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--rule-hair) solid var(--color-rule-2);
+}
+
+.checker-score__num {
+  font-family: var(--font-outlier);
+  font-size: clamp(2.5rem, 3.6vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.checker-score__host {
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.check-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  font-size: var(--text-md);
+}
+
+.check-list li:last-child {
+  border-bottom: 0;
+}
+
+.check-list__code {
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.checker-well__output {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.checker-well__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.checker-well__filename {
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+}
+
+.code-block {
+  margin: 0;
+  padding: var(--space-lg);
+  border-radius: var(--radius-input);
+  background-color: var(--color-cotton);
+  color: var(--color-print);
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  overflow-x: auto;
+  min-height: 248px;
+}
+
+/* Section 4: Process Rows with real <ol> counter */
+.workflow-list {
+  list-style: none;
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+  border-top: var(--rule-hair) solid var(--color-rule-2);
+}
+
+.workflow-list li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-columns);
+  align-items: baseline;
+  padding-block: var(--space-xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.workflow-list__title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.workflow-list__title::before {
+  content: "0" counter(step);
+  font-family: var(--font-outlier);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.workflow-list__desc {
+  color: var(--color-ink-2);
+  max-width: 54ch;
+}
+
+/* Section 5: Pricing on Coral's Dark Ink Board */
+.band-board {
+  background-color: var(--color-board);
+  color: var(--color-board-type);
+  padding-block: var(--section-gap-s);
+}
+
+.band-board h2,
+.band-board h3 {
+  color: var(--color-board-type);
+}
+
+.band-board .lead {
+  color: var(--color-board-muted);
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  border-top: var(--rule-hair) solid var(--color-board-rule);
+}
+
+.pricing-table th {
+  padding: var(--space-md) var(--space-lg) var(--space-md) 0;
+  border-bottom: var(--rule-hair) solid var(--color-board-rule);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-board-muted);
+  white-space: nowrap;
+}
+
+.pricing-table td {
+  padding: var(--space-lg) var(--space-lg) var(--space-lg) 0;
+  border-bottom: var(--rule-hair) solid var(--color-board-rule);
+  vertical-align: baseline;
+}
+
+.pricing-table__offer {
+  font-size: var(--text-title);
+  font-weight: 600;
+  color: var(--color-board-type);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.pricing-table__market {
+  font-size: var(--text-sm);
+  color: var(--color-board-muted);
+  white-space: nowrap;
+}
+
+.pricing-table__price {
+  font-family: var(--font-outlier);
+  font-size: var(--text-lg);
+  color: var(--color-board-type);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pricing-table__scope {
+  color: var(--color-board-muted);
+  max-width: 44ch;
+}
+
+.rails-sheet {
+  margin-top: var(--space-2xl);
+  padding: var(--space-lg) var(--space-xl);
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: var(--gap-columns);
+  align-items: center;
+}
+
+.rails-sheet__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.rails-sheet__title {
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--color-print);
+}
+
+.rails-sheet__copy {
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+  max-width: 62ch;
+}
+
+.rails-sheet__action {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Section 6: Letter Close Footer */
+.site-footer {
+  padding-block: var(--section-gap-s) var(--space-2xl);
+  background-color: var(--color-paper);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--gap-columns);
+  align-items: start;
+  padding-bottom: var(--space-2xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.footer-lead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: flex-start;
+}
+
+.footer-lead p {
+  color: var(--color-ink-2);
+  max-width: 46ch;
+}
+
+.footer-email {
+  font-size: var(--text-title);
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-2);
+  text-underline-offset: 0.2em;
+  overflow-wrap: break-word;
+}
+
+.footer-email:hover {
+  color: var(--color-accent-2);
+}
+
+.studio-facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-sm) var(--space-xl);
+  align-items: baseline;
+}
+
+.studio-facts dt {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+.studio-facts dd {
+  margin: 0;
+  font-size: var(--text-md);
+  color: var(--color-ink);
+}
+
+.colophon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-lg);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.colophon__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.colophon__links a {
+  text-decoration: none;
+  color: var(--color-muted);
+}
+
+.colophon__links a:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-2);
+}
+
+/* Responsive breakdown */
+@media (max-width: 60rem) {
+  .site-nav__links {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: var(--space-xl) var(--space-2xl);
+  }
+
+  .hero__grid,
+  .section-head,
+  .case-sheet,
+  .checker-well,
+  .workflow-list li,
+  .rails-sheet,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__grid {
+    gap: var(--gap-columns);
+  }
+
+  .stage-card {
+    height: 380px;
+  }
+
+  .section-head__side,
+  .rails-sheet__action {
+    justify-content: flex-start;
+  }
+
+  .case-sheet__outcome {
+    border-left: 0;
+    border-top: var(--rule-hair) solid var(--color-rule);
+  }
+
+  .pricing-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .pricing-table,
+  .pricing-table tbody,
+  .pricing-table tr,
+  .pricing-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .pricing-table tr {
+    padding-block: var(--space-lg);
+    border-bottom: var(--rule-hair) solid var(--color-board-rule);
+  }
+
+  .pricing-table td {
+    padding: var(--space-2xs) 0;
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 40rem) {
+  .btn--nav {
+    display: none;
+  }
+
+  .hero__actions {
+    gap: var(--space-md) var(--space-lg);
+  }
+
+  .stage-card {
+    height: 330px;
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .stage-card__bar {
+    flex-wrap: wrap;
+  }
+
+  .case-sheet__ledger,
+  .case-sheet__outcome,
+  .checker-well,
+  .rails-sheet {
+    padding: var(--space-lg);
+  }
+
+  .studio-facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2xs);
+  }
+
+  .studio-facts dd {
+    margin-bottom: var(--space-sm);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .groove__btn,
+  .layer-btn,
+  .site-nav__links a,
+  .text-link {
+    transition: none;
+  }
+}
