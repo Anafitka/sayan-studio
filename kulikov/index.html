@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kulikov | Кондитерский дом «Куликовский» с 1991 года</title>
+  <meta name="description" content="Кондитерский дом Kulikov (Куликовский): натуральные торты и десерты в формате hand-made с 1991 года. 163 фирменных магазина и кофеен в Кыргызстане, Казахстане и России. ISO 22000 и Халал.">
+  <meta property="og:title" content="Kulikov | Кондитерский дом «Куликовский»">
+  <meta property="og:description" content="Натуральные торты и десерты с 1991 года: Птичье молоко, Каприз, Наполеон, Молочная девочка и заказные торты в Бишкеке.">
+  <meta property="og:image" content="assets/hero-chocolate-dome.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='18' fill='%231B062F'/%3E%3Cpath d='M18 15c1-4.5 3.6-7.4 7-8.2' stroke='%23F2C14E' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='17.5' cy='21.5' r='7' fill='%23D92B4B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=2">
+</head>
+<body>
+  <!-- Sticky Royal Plum Glass Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-mark" href="#top" aria-label="Kulikov, на главную">
+        <svg class="brand-cherry" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-opacity="0.28" stroke-width="1"/>
+          <path d="M18 15c1-4.5 3.6-7.4 7-8.2" stroke="#F2C14E" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M21.5 9.2c2.2-1.8 4.8-1.4 5.6.2-2.2 1.2-4.2 1.1-5.6-.2Z" fill="#F2C14E"/>
+          <circle cx="17.5" cy="21.5" r="6.8" fill="#D92B4B"/>
+          <path d="M14.7 19.6c.7-1.2 1.8-1.9 3.1-2.1" stroke="#FFF6D0" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Kulikov</span>
+          <span class="brand-sub">Кондитерский дом с 1991</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Основные разделы">
+        <a href="#heritage">О доме</a>
+        <a href="#catalog">Хиты продаж</a>
+        <a href="#custom-cake">Заказной торт</a>
+        <a href="#geography">163 магазина</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="bag-btn" type="button" id="open-bag-btn" aria-label="Открыть корзину">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M5 8h14l1 12H4L5 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span>Корзина</span>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+
+        <button class="menu-toggle" type="button" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+      <a href="#heritage">О кондитерском доме</a>
+      <a href="#catalog">Хиты продаж</a>
+      <a href="#custom-cake">Заказной торт</a>
+      <a href="#geography">География и франшиза</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================
+         HERO: Royal Velvet Plum + Real-Time WebGL Silk Shader
+         ===================================================== -->
+    <section class="hero">
+      <div class="hero-webgl-wrap" aria-hidden="true">
+        <canvas id="kulikov-webgl"></canvas>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge in-rise" style="--d: 40ms">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="14" r="6" fill="#D92B4B"/>
+              <path d="M12 8c1-3 3-5 5.5-5.5" stroke="#F2C14E" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span>Бишкек, с 1991 года, ISO 22000 и Халал</span>
+          </div>
+
+          <h1 class="hero-title in-rise" style="--d: 120ms">Натуральные торты в формате hand-made</h1>
+
+          <p class="hero-lead in-rise" style="--d: 240ms">
+            С первого «Птичьего молока» Олега Куликова до 163 фирменных магазинов в трех странах. Без искусственных консервантов, из отборных сливок и шоколада.
+          </p>
+
+          <div class="hero-actions in-rise" style="--d: 340ms">
+            <div class="magnet-wrap">
+              <a class="btn-gold" href="#catalog">
+                <span>Выбрать торт</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+            <a class="btn-glass" href="#custom-cake">Собрать заказной торт</a>
+          </div>
+        </div>
+
+        <!-- Right Stage: Interactive 4-Hit Kulikov Cake Showcase -->
+        <div class="hero-stage in-rise" style="--d: 220ms" tabindex="0" aria-label="Витрина хитов Kulikov">
+          <div class="stage-frame">
+            <div class="stage-viewport">
+              <figure class="hero-slide is-active"
+                data-title="Торт «Птичье молоко»"
+                data-note="Тот самый первый рецепт 1991 года: воздушное суфле под шоколадным ганашем"
+                data-weight="950 г"
+                data-price="1 290 сом"
+                data-tint="0.62,0.22,0.72">
+                <img src="assets/hero-chocolate-dome.jpg" alt="Торт Птичье молоко под темным шоколадным ганашем" width="1280" height="853">
+              </figure>
+
+              <figure class="hero-slide"
+                data-title="«Молочная девочка» гранд"
+                data-note="Малина и кокос, тонкие коржи на сгущенном молоке, 1 110 г"
+                data-weight="1 110 г"
+                data-price="1 590 сом"
+                data-tint="0.82,0.24,0.44">
+                <img src="assets/macarons-box.jpg" alt="Ягодный десерт Молочная девочка малина-кокос" width="1280" height="853">
+              </figure>
+
+              <figure class="hero-slide"
+                data-title="Торт «Наполеон»"
+                data-note="Хрустящие слоеные коржи с нежным заварным кремом, 1 300 г"
+                data-weight="1 300 г"
+                data-price="1 490 сом"
+                data-tint="0.88,0.68,0.28">
+                <img src="assets/castella-sponge.jpg" alt="Классический торт Наполеон 1300 г" width="1280" height="850">
+              </figure>
+
+              <figure class="hero-slide"
+                data-title="Тарт «Голландский»"
+                data-note="Яблочная начинка с корицей и хрустящая песочная основа, 900 г"
+                data-weight="900 г"
+                data-price="1 150 сом"
+                data-tint="0.78,0.52,0.24">
+                <img src="assets/dutch-apple-tart.jpg" alt="Тарт Голландский яблочный с ванильным кремом" width="1280" height="853">
+              </figure>
+
+              <div class="stage-scrim" aria-hidden="true"></div>
+
+              <div class="stage-overlay">
+                <div class="stage-meta">
+                  <div class="stage-title" id="stage-title">Торт «Птичье молоко»</div>
+                  <div class="stage-note" id="stage-note">Тот самый первый рецепт 1991 года: воздушное суфле под шоколадным ганашем</div>
+                </div>
+                <div class="stage-controls">
+                  <span class="stage-index" id="stage-index">01 / 04</span>
+                  <button class="stage-arrow" type="button" id="stage-prev" aria-label="Предыдущий торт">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+                  </button>
+                  <button class="stage-arrow" type="button" id="stage-next" aria-label="Следующий торт">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flavor-tabs" role="tablist" aria-label="Выбор торта">
+              <button class="flavor-tab" type="button" role="tab" aria-selected="true">
+                <span class="tab-idx">01</span>
+                <span class="tab-name">Птичье молоко</span>
+              </button>
+              <button class="flavor-tab" type="button" role="tab" aria-selected="false">
+                <span class="tab-idx">02</span>
+                <span class="tab-name">Молочная девочка</span>
+              </button>
+              <button class="flavor-tab" type="button" role="tab" aria-selected="false">
+                <span class="tab-idx">03</span>
+                <span class="tab-name">Наполеон</span>
+              </button>
+              <button class="flavor-tab" type="button" role="tab" aria-selected="false">
+                <span class="tab-idx">04</span>
+                <span class="tab-name">Голландский тарт</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: Heritage 1991 + Real kulikov.com Metrics + GSAP Manifesto
+         ===================================================== -->
+    <section class="band-cream section-pad" id="heritage">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-val" data-count-to="1991">1991</div>
+            <div class="stat-label">Год основания в Бишкеке с первого «Птичьего молока»</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" data-count-to="35" data-suffix=" лет">35 лет</div>
+            <div class="stat-label">Опыта семейного производства и любви покупателей</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" data-count-to="163">163</div>
+            <div class="stat-label">Фирменных магазина и кофеен в КР, Казахстане и России</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" data-count-to="90" data-prefix="до " data-suffix=" дн.">до 90 дн.</div>
+            <div class="stat-label">Свежесть после шоковой заморозки без консервантов</div>
+          </div>
+        </div>
+
+        <div class="heritage-grid">
+          <div>
+            <p class="manifesto-text" id="manifesto-text">
+              Производство натуральных кондитерских изделий в промышленных масштабах, но с бережностью и вкусом домашнего hand-made.
+            </p>
+            <div class="iso-badges">
+              <div class="iso-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 4v5c0 4.8-3 8.2-7 9-4-.8-7-4.2-7-9V7l7-4Z"/><path d="M9 12l2 2 4-4"/></svg>
+                <span>ISO 22000 безопасность</span>
+              </div>
+              <div class="iso-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+                <span>Сертификаты Халал КР и КЗ</span>
+              </div>
+              <div class="iso-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M5 8l7 4 7-4M5 16l7-4 7 4"/></svg>
+                <span>Шоковая заморозка</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="craft-frame">
+            <div class="craft-frame-media">
+              <img src="assets/melted-chocolate.jpg" alt="Натуральный темный шоколад для глазури Kulikov" width="1280" height="960" data-parallax>
+            </div>
+            <figcaption class="craft-caption">
+              <span>Натуральное сырье и строгий контроль гигиены</span>
+              <span>С Kulikov безопасно</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: Хиты продаж (Catalogue + Arc-Fly Cherry to Bag)
+         ===================================================== -->
+    <section class="band-vanilla section-pad" id="catalog">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Хиты продаж Kulikov</h2>
+            <p class="section-sub">Популярные десерты, которые выбирают каждый день в трех странах. Добавьте позиции в корзину для быстрого оформления в WhatsApp.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Категории десертов">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все хиты</button>
+            <button class="filter-btn" type="button" data-filter="cakes" aria-pressed="false">Легендарные торты</button>
+            <button class="filter-btn" type="button" data-filter="tarts" aria-pressed="false">Тарты и выпечка</button>
+            <button class="filter-btn" type="button" data-filter="coffee" aria-pressed="false">Шоколад и кофе</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="product-card is-wide" data-category="cakes">
+            <div class="product-media">
+              <img src="assets/hero-chocolate-dome.jpg" alt="Торт Птичье молоко Kulikov" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Торт «Птичье молоко»</h3>
+                <span class="product-weight">950 г</span>
+              </div>
+              <p class="product-desc">Исторический хит с 1991 года. Воздушное ванильное суфле на тонком бисквите под натуральным шоколадным ганашем.</p>
+              <div class="product-foot">
+                <span class="product-price">1 290 сом</span>
+                <button class="add-bag-btn" type="button" data-id="ptichye" data-name="Торт «Птичье молоко» (950 г)" data-price="1290" data-img="assets/hero-chocolate-dome.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cakes">
+            <div class="product-media">
+              <img src="assets/cream-rolls.jpg" alt="Торт Каприз гранд с грецким орехом и шантильи" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Торт «Каприз» гранд</h3>
+                <span class="product-weight">950 г</span>
+              </div>
+              <p class="product-desc">Нежный бисквит с грецким орехом и изюмом, прослоенный воздушным кремом шантильи.</p>
+              <div class="product-foot">
+                <span class="product-price">1 350 сом</span>
+                <button class="add-bag-btn" type="button" data-id="kapriz" data-name="Торт «Каприз» гранд (950 г)" data-price="1350" data-img="assets/cream-rolls.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cakes">
+            <div class="product-media">
+              <img src="assets/macarons-box.jpg" alt="Торт Молочная девочка малина-кокос гранд" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">«Молочная девочка» малина-кокос</h3>
+                <span class="product-weight">1 110 г</span>
+              </div>
+              <p class="product-desc">Тонкие коржи на сгущенном молоке, легкий сливочный крем, ягодная кислинка малины и кокос.</p>
+              <div class="product-foot">
+                <span class="product-price">1 590 сом</span>
+                <button class="add-bag-btn" type="button" data-id="molochnaya" data-name="«Молочная девочка» малина-кокос (1 110 г)" data-price="1590" data-img="assets/macarons-box.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cakes">
+            <div class="product-media">
+              <img src="assets/castella-sponge.jpg" alt="Торт Наполеон классический 1300 г" loading="lazy" width="1280" height="850">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Торт «Наполеон»</h3>
+                <span class="product-weight">1 300 г</span>
+              </div>
+              <p class="product-desc">Классические тонкие слоеные коржи, щедро пропитанные домашним заварным кремом со сливками.</p>
+              <div class="product-foot">
+                <span class="product-price">1 490 сом</span>
+                <button class="add-bag-btn" type="button" data-id="napoleon" data-name="Торт «Наполеон» (1 300 г)" data-price="1490" data-img="assets/castella-sponge.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tarts">
+            <div class="product-media">
+              <img src="assets/dutch-apple-tart.jpg" alt="Тарт Голландский яблочный 900 г" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Тарт «Голландский» яблочный</h3>
+                <span class="product-weight">900 г</span>
+              </div>
+              <p class="product-desc">Ароматные печеные яблоки с корицей в рассыпчатом песочном тесте. Отлично сочетается с мороженым.</p>
+              <div class="product-foot">
+                <span class="product-price">1 150 сом</span>
+                <button class="add-bag-btn" type="button" data-id="dutch-tart" data-name="Тарт «Голландский» яблочный (900 г)" data-price="1150" data-img="assets/dutch-apple-tart.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tarts">
+            <div class="product-media">
+              <img src="assets/almond-croissant.jpg" alt="Медовик со сливками и миндальная выпечка" loading="lazy" width="1280" height="964">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">«Медовик» со сливками</h3>
+                <span class="product-weight">1 000 г</span>
+              </div>
+              <p class="product-desc">Мягкие коржи на цветочном меде с воздушным кремом шантильи. Есть вариации с орехами и бананом.</p>
+              <div class="product-foot">
+                <span class="product-price">1 320 сом</span>
+                <button class="add-bag-btn" type="button" data-id="medovik" data-name="Торт «Медовик» со сливками (1 000 г)" data-price="1320" data-img="assets/almond-croissant.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="coffee">
+            <div class="product-media">
+              <img src="assets/hazelnut-pralines.jpg" alt="Шоколад ручной работы Kulikov с фундуком" loading="lazy" width="1280" height="705">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Шоколад и пралине ручной работы</h3>
+                <span class="product-weight">200 г</span>
+              </div>
+              <p class="product-desc">Авторские конфеты из темного и молочного шоколада с цельным обжаренным фундуком в фирменной коробке.</p>
+              <div class="product-foot">
+                <span class="product-price">680 сом</span>
+                <button class="add-bag-btn" type="button" data-id="praline" data-name="Шоколад и пралине ручной работы (200 г)" data-price="680" data-img="assets/hazelnut-pralines.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card is-wide" data-category="coffee">
+            <div class="product-media">
+              <img src="assets/cappuccino-marble.jpg" alt="Фирменная кофейня Kulikov: капучино и десерт" loading="lazy" width="1280" height="960">
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <h3 class="product-name">Кофейня Kulikov: капучино и порционный десерт</h3>
+                <span class="product-weight">300 мл + десерт</span>
+              </div>
+              <p class="product-desc">Свежесваренный кофе из фирменных кофеен Kulikov в паре с нежным пирожным или кусочком торта на ваш выбор.</p>
+              <div class="product-foot">
+                <span class="product-price">420 сом</span>
+                <button class="add-bag-btn" type="button" data-id="coffee-duo" data-name="Капучино и порционный десерт Kulikov" data-price="420" data-img="assets/cappuccino-marble.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В корзину</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: Live Custom Cake Atelier («Заказной торт Kulikov»)
+         ===================================================== -->
+    <section class="band-cream section-pad" id="custom-cake">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Заказной торт для вашего события</h2>
+            <p class="section-sub">Детские, свадебные, праздничные и корпоративные торты ручной работы от 1 999 сом. Выберите легендарную начинку Kulikov и введите надпись.</p>
+          </div>
+        </div>
+
+        <div class="studio-card">
+          <div class="builder-grid">
+            <div>
+              <div class="builder-group">
+                <span class="builder-label">1. Вес и масштаб торта</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-k-weight="1.5 кг (8-10 гостей)" data-price="1999" aria-pressed="true">1.5 кг (от 1 999 сом)</button>
+                  <button class="choice-chip" type="button" data-k-weight="2.5 кг (14-18 гостей)" data-price="3490" aria-pressed="false">2.5 кг (от 3 490 сом)</button>
+                  <button class="choice-chip" type="button" data-k-weight="4 кг (двухъярусный)" data-price="5990" aria-pressed="false">4 кг двухъярусный</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">2. Фирменная начинка Kulikov</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-k-filling="Птичье молоко (суфле и шоколад)" data-glaze="#23141C" data-rim="#5A287D" aria-pressed="true">Птичье молоко</button>
+                  <button class="choice-chip" type="button" data-k-filling="Каприз (грецкий орех, изюм, шантильи)" data-glaze="#FAF3E6" data-rim="#7E359B" aria-pressed="false">Каприз с орехом</button>
+                  <button class="choice-chip" type="button" data-k-filling="Молочная девочка малина-кокос" data-glaze="#FCEBF0" data-rim="#B83B68" aria-pressed="false">Молочная девочка</button>
+                  <button class="choice-chip" type="button" data-k-filling="Медовик со сливками" data-glaze="#F6E6C6" data-rim="#B37D36" aria-pressed="false">Медовик со сливками</button>
+                  <button class="choice-chip" type="button" data-k-filling="Наполеон классический" data-glaze="#FAF4E8" data-rim="#9C7A4D" aria-pressed="false">Наполеон</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">3. Повод и декор</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-k-occasion="День рождения" data-extra="0" aria-pressed="true">День рождения</button>
+                  <button class="choice-chip" type="button" data-k-occasion="Свадьба или Той" data-extra="700" aria-pressed="false">Свадьба / Той (+700 сом)</button>
+                  <button class="choice-chip" type="button" data-k-occasion="Фотопечать на торте" data-extra="400" aria-pressed="false">Фотопечать (+400 сом)</button>
+                  <button class="choice-chip" type="button" data-k-occasion="Корпоративный торт" data-extra="500" aria-pressed="false">Корпоратив (+500 сом)</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <label class="builder-label" for="k-inscription">4. Ваша надпись на торте</label>
+                <input class="ruled-input" id="k-inscription" type="text" maxlength="24" value="С праздником!" placeholder="Например: С юбилеем, Бишкек!">
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">5. Город получения</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-k-city="Бишкек, доставка или самовывоз" aria-pressed="true">Бишкек</button>
+                  <button class="choice-chip" type="button" data-k-city="Ош, фирменный магазин" aria-pressed="false">Ош</button>
+                  <button class="choice-chip" type="button" data-k-city="Алматы, фирменный магазин" aria-pressed="false">Алматы</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Kulikov Royal Cake Preview with Iconic Cherry -->
+            <div class="cake-preview-col">
+              <div class="cake-stage" id="k-cake-stage" aria-label="Живой предпросмотр торта Kulikov">
+                <svg class="cake-svg" viewBox="0 0 280 280" fill="none" role="img" aria-label="Эскиз заказного торта Kulikov с фирменной вишенкой">
+                  <circle cx="140" cy="140" r="130" fill="#FFFDF9" stroke="#E4D8E8" stroke-width="1.5"/>
+                  <circle cx="140" cy="140" r="118" stroke="#EFE6F2" stroke-width="1"/>
+                  <circle id="k-svg-outer" cx="140" cy="140" r="98" fill="#5A287D"/>
+                  <circle id="k-svg-top" cx="140" cy="140" r="90" fill="#23141C"/>
+                  <circle id="k-svg-ring" cx="140" cy="140" r="78" stroke="#F2C14E" stroke-width="1.5" stroke-dasharray="3 6" opacity="0.72"/>
+                  <!-- Iconic Kulikov Little Cherry Mark -->
+                  <g id="k-svg-cherry">
+                    <path d="M140 65c2-7 6-11 11-12" stroke="#F2C14E" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M145 55c4-3 8-2 9 1-4 2-7 1-9-1Z" fill="#70A865"/>
+                    <circle cx="140" cy="73" r="11" fill="#D92B4B"/>
+                    <path d="M135.5 70c1.2-2 3-3 5-3.3" stroke="#FFF6D0" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+                  </g>
+                  <text id="k-svg-text" x="140" y="150" text-anchor="middle" fill="#FFF6D0" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="20" font-weight="500">
+                    <tspan id="k-svg-line1" x="140" dy="0">С праздником!</tspan>
+                    <tspan id="k-svg-line2" x="140" dy="0"></tspan>
+                  </text>
+                </svg>
+              </div>
+
+              <div class="cake-summary">
+                <div class="cake-summary-row">
+                  <span>Вес</span>
+                  <strong id="k-sum-weight">1.5 кг (8-10 гостей)</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Начинка</span>
+                  <strong id="k-sum-filling">Птичье молоко (суфле и шоколад)</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Оформление</span>
+                  <strong id="k-sum-occasion">День рождения</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Город</span>
+                  <strong id="k-sum-city">Бишкек, доставка или самовывоз</strong>
+                </div>
+
+                <div class="cake-total-line">
+                  <span>Ориентир</span>
+                  <span class="cake-total-price" id="k-sum-price">от 1 999 сом</span>
+                </div>
+
+                <a class="btn-plum cake-cta" id="k-wa-btn" href="https://wa.me/996556583858" target="_blank" rel="noopener">
+                  <span>Заказать в WhatsApp</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: Geography (3 Countries) + Franchise & B2B
+         ===================================================== -->
+    <section class="band-royal section-pad" id="geography">
+      <div class="wrap geo-grid">
+        <div>
+          <h2 class="section-title section-title--light">Фиолетовая семья в трех странах</h2>
+          <p class="section-sub section-sub--light">163 фирменных магазина и кофеен, собственная логистика с шоковой заморозкой и партнерская франшиза.</p>
+
+          <div class="geo-tabs" role="tablist" aria-label="Страны присутствия Kulikov">
+            <button class="geo-tab" type="button" role="tab" data-geo="kg" aria-pressed="true">Кыргызстан</button>
+            <button class="geo-tab" type="button" role="tab" data-geo="kz" aria-pressed="false">Казахстан</button>
+            <button class="geo-tab" type="button" role="tab" data-geo="ru" aria-pressed="false">Россия</button>
+          </div>
+
+          <div class="geo-panel">
+            <h3 class="geo-title" id="geo-title">Кыргызстан: родина бренда с 1991 года</h3>
+            <p class="geo-desc" id="geo-desc">Головная фабрика в экологически чистом регионе, фирменные кондитерские, кофейни и доставка по Бишкеку. Сертификация ISO 22000 и Халал.</p>
+            <div class="geo-meta-row">
+              <div>
+                <span class="geo-meta-label">Формат</span>
+                <strong class="geo-meta-val" id="geo-stores">Фабрика, магазины и кофейни</strong>
+              </div>
+              <div>
+                <span class="geo-meta-label">Ключевые города</span>
+                <strong class="geo-meta-val" id="geo-cities">Бишкек, Ош, регионы КР</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="franchise-card">
+          <div class="franchise-media">
+            <img src="assets/espresso-pour.jpg" alt="Фирменная кофейня и франшиза Kulikov" loading="lazy" width="960" height="1438">
+          </div>
+          <div class="franchise-body">
+            <h3 class="franchise-title">Партнерство и франшиза Kulikov</h3>
+            <p class="franchise-text">Готовая модель фирменного магазина и кофейни, поставки десертов с сохранением свежести до 90 дней и поддержка команды бренда.</p>
+            <div class="franchise-actions">
+              <a class="btn-gold" href="https://kulikov.com/home" target="_blank" rel="noopener">Перейти на kulikov.com</a>
+              <a class="link-light" href="tel:+996556583858">+996 556 58 38 58</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Royal Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-wordmark">Kulikov</div>
+          <p class="footer-sub">Кондитерский дом «Куликовский», Бишкек, с 1991 года</p>
+        </div>
+        <nav class="footer-nav" aria-label="Ссылки в подвале">
+          <a href="#heritage">О доме</a>
+          <a href="#catalog">Хиты продаж</a>
+          <a href="#custom-cake">Заказной торт</a>
+          <a href="#geography">Франшиза</a>
+          <a href="https://kulikov.com/home" target="_blank" rel="noopener">kulikov.com</a>
+          <a href="tel:+996556583858">+996 556 58 38 58</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Флагманский концепт-редизайн выполнен командой AKSI (UI, WebGL, GSAP, QA)</span>
+        <span class="footer-credits">
+          Фото:
+          <a href="https://commons.wikimedia.org/wiki/File:Aldea_dessert_plating.jpg" target="_blank" rel="noopener">Edsel Little</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg" target="_blank" rel="noopener">W.carter</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Arc-en-ciel_comestible.jpg" target="_blank" rel="noopener">Sunny Ripert</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Castella_002.jpg" target="_blank" rel="noopener">Ocdp</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg" target="_blank" rel="noopener">Andy Li</a> (CC BY-SA / CC0)
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Origin-Aware Bag Drawer («Корзина Kulikov») -->
+  <div class="bag-backdrop" id="bag-backdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bag-drawer" aria-hidden="true" aria-label="Корзина заказа Kulikov">
+    <div class="drawer-head">
+      <h2>Корзина Kulikov</h2>
+      <button class="close-btn" type="button" id="close-bag-btn" aria-label="Закрыть корзину">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="bag-list"></div>
+
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>Итого ориентир</span>
+        <strong id="bag-total">0 сом</strong>
+      </div>
+      <a class="btn-plum" id="bag-wa-btn" style="width: 100%" href="https://wa.me/996556583858" target="_blank" rel="noopener">
+        <span>Оформить в WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="k-toast" id="k-toast" role="status" aria-live="polite"></div>
+
+  <!-- Local GSAP 3.15.1 + WebGL Silk + App Engine -->
+  <script src="./vendor/gsap.min.js" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./kulikov-webgl.js" defer></script>
+  <script src="./kulikov-app.js" defer></script>
+</body>
+</html>
