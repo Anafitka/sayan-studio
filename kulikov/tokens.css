@@ -1,180 +1,62 @@
-/* Hallmark · v2.0.0 · theme: kulikov-royal · genre: editorial */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, balanced dark royal plum velvet hero and footer with warm vanilla cream editorial bands, honey gold CTA, and restrained cherry accents */
+/* unslop by Damir Sokolovsky (@heydamir), CC BY 4.0 · Kulikov (Бишкек, 1991) */
+/* Direction: calm, appetizing daylight patisserie gallery. Warm neutral surfaces, real Kulikov #5C2282 strictly as accent, real studio cake photography. */
 
 :root {
-  /* =====================================================================
-     1. BRAND PALETTE — Kulikov Royal Identity (verified kulikov.com)
-     All neutrals tinted with warm royal plum or vanilla chroma (zero pure #000/#fff)
-     ===================================================================== */
+  /* Warm Neutral Ramp (low saturation, lets real cake photography carry all color) */
+  --bg: #f6f4f0;
+  --surface: #ffffff;
+  --surface-raised: #efece6;
+  --surface-subtle: #faf9f6;
+  --hairline: rgba(26, 23, 21, 0.08);
+  --hairline-strong: rgba(26, 23, 21, 0.16);
 
-  /* Royal Deep Plum Velvet Surfaces */
-  --color-plum-floor: #160426;
-  --color-plum-abyss: #1B062F;
-  --color-plum-deep: #2C0A4B;
-  --color-plum-velvet: #3A0B66;
-  --color-plum-elevated: #49147A;
-  --color-violet-brand: #8A3FA0;
-  --color-violet-deep: #7E359B;
-  --color-violet-soft: #C496D6;
+  /* Three Text Roles (WCAG AA/AAA verified) */
+  --text: #1a1715;
+  --text-secondary: #58524c;
+  --text-muted: #787068;
 
-  /* Warm Vanilla Cream Editorial Surfaces */
-  --color-vanilla-card: #FFFDF9;
-  --color-vanilla-bg: #FAF6F0;
-  --color-vanilla-well: #F2EAE0;
-  --color-vanilla-warm: #FFF6D0;
+  /* Real Brand Accent (Kulikov Violet — accent only, leaves surfaces) */
+  --accent: #5c2282;
+  --accent-hover: #481868;
+  --accent-soft: rgba(92, 34, 130, 0.08);
+  --accent-text: #ffffff;
+  --stem: #7ab51d;
+  --cherry: #c8233f;
 
-  /* Signature Accents — Honey Gold & Iconic Kulikov Cherry */
-  --color-gold: #F2C14E;
-  --color-gold-hover: #F7CF6F;
-  --color-gold-active: #DFAC38;
-  --color-gold-ink: #1B062F;
+  /* Typography */
+  --font-sans: "Onest", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --color-cherry: #D92B4B;
-  --color-cherry-hover: #A81B35;
-  --color-cherry-ink: #FFFDF9;
+  /* 4px Spacing Scale */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+  --s-24: 96px;
 
-  /* Inks & Hairlines — Light Vanilla Surfaces (WCAG AA+ >= 4.5:1) */
-  --color-ink: #1F0D2E;
-  --color-ink-secondary: #432C57;
-  --color-muted: #655078;
-  --color-rule: rgba(44, 10, 75, 0.14);
-  --color-rule-strong: rgba(44, 10, 75, 0.28);
-  --color-field-border: #826E96;
+  /* Nested Radius Math (panel 16 -> pad 8 -> inner 8) */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
 
-  /* Inks & Hairlines — Dark Royal Plum Surfaces (WCAG AA+ >= 7:1) */
-  --color-ink-on-dark: #FAF6F0;
-  --color-ink-on-dark-soft: #E0D6EA;
-  --color-muted-on-dark: #BDA9D1;
-  --color-rule-dark: rgba(250, 246, 240, 0.16);
-  --color-rule-dark-strong: rgba(250, 246, 240, 0.34);
+  /* Soft Neutral Light-Theme Elevation (zero colored glows) */
+  --shadow-sm: 0 1px 2px rgba(26, 23, 21, 0.05);
+  --shadow-md: 0 8px 24px rgba(26, 23, 21, 0.06);
+  --shadow-drawer: -12px 0 36px rgba(26, 23, 21, 0.12);
 
-  /* Frosted Plum Glass & Surfaces */
-  --color-header-top: rgba(27, 6, 47, 0.56);
-  --color-header-scrolled: rgba(27, 6, 47, 0.92);
-  --color-glass-bg: rgba(250, 246, 240, 0.08);
-  --color-glass-hover: rgba(250, 246, 240, 0.16);
-  --color-glass-active: rgba(250, 246, 240, 0.24);
-  --color-stage-surface: rgba(44, 10, 75, 0.72);
-  --color-backdrop: rgba(18, 4, 31, 0.68);
-  --color-toast-bg: #1F0D2E;
-  --color-toast-ink: #FAF6F0;
+  /* Single Motion Easing Curve */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 360ms;
 
-  /* Monochromatic Royal Plum Velvet Canvases & Scrims */
-  --color-hero-canvas: linear-gradient(145deg, #1B062F 0%, #2C0A4B 54%, #3A0B66 100%);
-  --color-geo-canvas: linear-gradient(155deg, #2C0A4B 0%, #1B062F 100%);
-  --color-scrim-stage: linear-gradient(
-    180deg,
-    rgba(27, 6, 47, 0.06) 0%,
-    rgba(27, 6, 47, 0.28) 50%,
-    rgba(27, 6, 47, 0.88) 100%
-  );
-
-  /* Tactile Organic Velvet Grain */
-  --texture-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
-
-  /* Interactive Browser Surfaces & Focus Rings */
-  --color-selection-bg: #F2C14E;
-  --color-selection-ink: #1B062F;
-  --color-focus-light: #7E359B;
-  --color-focus-dark: #F2C14E;
-  --color-scrollbar-thumb: #3A0B66;
-  --color-scrollbar-track: #F2EAE0;
-
-  /* =====================================================================
-     2. ELEVATION — Directional Offset Shadows (Zero Neon Glows)
-     ===================================================================== */
-  --shadow-header: 0 8px 20px -10px rgba(14, 2, 24, 0.55);
-  --shadow-stage: 0 18px 34px -12px rgba(12, 2, 22, 0.56);
-  --shadow-drawer: -12px 0 32px rgba(18, 4, 31, 0.32);
-  --shadow-toast: 0 12px 24px -6px rgba(18, 4, 31, 0.4);
-  --shadow-cherry: 0 4px 10px rgba(27, 6, 47, 0.35);
-
-  /* =====================================================================
-     3. TYPOGRAPHY — 100% Cyrillic-Native Couture Pairing
-     ===================================================================== */
-  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
-  --font-body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
-
-  /* Strictly 3 weights across the entire document */
-  --weight-regular: 400;
-  --weight-medium: 500;
-  --weight-semibold: 600;
-
-  /* Fluid Editorial Scale */
-  --text-display: clamp(2.35rem, 3.85vw, 3.85rem);
-  --text-section: clamp(2rem, 3.1vw, 2.95rem);
-  --text-section-sm: clamp(1.5rem, 2.1vw, 2rem);
-  --text-manifesto: clamp(1.5rem, 2.35vw, 2.25rem);
-  --text-stat: clamp(2.25rem, 3.5vw, 3.5rem);
-  --text-title-lg: clamp(1.375rem, 1.75vw, 1.75rem);
-  --text-title: clamp(1.1875rem, 1.35vw, 1.375rem);
-  --text-brand: 1.375rem;
-  --text-lead: clamp(1.03125rem, 1.15vw, 1.15625rem);
-  --text-body: 1rem;
-  --text-ui: 0.9375rem;
-  --text-small: 0.875rem;
-  --text-micro: 0.8125rem;
-
-  /* Leading & Tracking */
-  --leading-display: 1.07;
-  --leading-section: 1.12;
-  --leading-title: 1.24;
-  --leading-manifesto: 1.32;
-  --leading-body: 1.58;
-  --tracking-display: -0.025em;
-  --tracking-section: -0.02em;
-  --tracking-tight: -0.01em;
-  --tracking-normal: 0em;
-
-  /* =====================================================================
-     4. SPACING SCALE — Strict Geometric Rhythm
-     ===================================================================== */
-  --space-3xs: 0.125rem;  /* 2px */
-  --space-2xs: 0.25rem;   /* 4px */
-  --space-xs: 0.5rem;     /* 8px */
-  --space-sm: 0.75rem;    /* 12px */
-  --space-md: 1rem;       /* 16px */
-  --space-lg: 1.5rem;     /* 24px */
-  --space-xl: 2.5rem;     /* 40px */
-  --space-2xl: 4rem;      /* 64px */
-  --space-3xl: 6rem;      /* 96px */
-  --space-4xl: 8rem;      /* 128px */
-
-  /* =====================================================================
-     5. LAYOUT, CONTROLS & CONCENTRIC RADII
-     ===================================================================== */
-  --container-max: 87.5rem; /* 1400px: clean 260px gutters at 1920px */
-  --container-pad: clamp(1rem, 3vw, 2.5rem);
-  --header-height: 4.5rem;  /* 72px */
-  --control-height: 3rem;   /* 48px primary touch target */
-  --control-height-sm: 2.75rem; /* 44px minimum WCAG touch target */
-  --drawer-width: 27rem;
-
-  --radius-xs: 0.375rem;
-  --radius-sm: 0.625rem;
-  --radius-md: 1rem;
-  --radius-lg: 1.5rem;
-  --radius-pill: 999px;
-  --radius-circle: 50%;
-
-  /* =====================================================================
-     6. MOTION & STACKING CONTEXTS
-     ===================================================================== */
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-in: cubic-bezier(0.4, 0, 1, 1);
-  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
-
-  --dur-micro: 120ms;
-  --dur-short: 220ms;
-  --dur-med: 320ms;
-  --dur-long: 440ms;
-
-  --z-base: 1;
-  --z-raised: 10;
-  --z-dropdown: 100;
-  --z-sticky: 200;
-  --z-sticky-nav: 300;
-  --z-modal: 400;
-  --z-toast: 500;
-  --z-tooltip: 600;
+  --container: 1240px;
 }
