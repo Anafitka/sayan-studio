@@ -1,0 +1,86 @@
+/* Hallmark · v2.0.0 · theme: atelier (dealt 2/3, seed kapriza-luxury-patisserie-bakery-cce4) · genre: editorial */
+/* critique: bespoke Atelier limewash-cotton patisserie register for Bishkek "Сладкий Каприз", Parisian slate signal over deep Belgian chocolate ink */
+
+:root {
+  /* Paper & Cotton Surfaces (Atelier limewash + cotton card stock) */
+  --color-paper: #f5efe7;
+  --color-paper-2: #ede4d8;
+  --color-paper-3: #e3d7c7;
+  --color-card: #fbf8f3;
+  --color-card-lit: #fffdf9;
+  --color-card-shade: #f3ebe0;
+  --color-card-edge: #ded2c2;
+  --color-lit: rgba(255, 253, 249, 0.92);
+
+  /* Ink & Belgian Chocolate Hierarchy */
+  --color-ink: #1e1612;
+  --color-ink-2: #473931;
+  --color-muted: #75655b;
+  --color-pencil: #847469;
+  --color-rule: #d8cbba;
+  --color-dark-surface: #1b1411;
+  --color-dark-ink: #f8f2ea;
+  --color-dark-muted: rgba(248, 242, 234, 0.74);
+
+  /* Restrained Atelier Cool Slate Signal (under 4% of viewport) */
+  --color-accent: #2c3f59;
+  --color-accent-hover: #1e2d42;
+  --color-accent-ink: #f9f6f1;
+  --color-focus: #2c3f59;
+
+  /* Surface Overlays & Tactile Tints */
+  --color-scrim-deep: rgba(27, 20, 17, 0.72);
+  --color-backdrop: rgba(27, 20, 17, 0.48);
+  --color-pressed: rgba(42, 28, 20, 0.06);
+  --color-dark-rule: rgba(248, 242, 234, 0.16);
+  --color-strip-1: #3b2a24;
+  --color-strip-2: #8c6a47;
+  --color-strip-3: #7d626e;
+  --color-strip-4: #2c3f59;
+
+  /* Typography (100% Cyrillic-native couture pairing: Brygada 1918 + Onest) */
+  --font-display: "Brygada 1918", Georgia, "Times New Roman", serif;
+  --font-body: "Onest", system-ui, -apple-system, sans-serif;
+
+  /* Type Scale */
+  --text-display-xl: clamp(2.65rem, 4.7vw, 4.35rem);
+  --text-display-l: clamp(1.95rem, 3.2vw, 3rem);
+  --text-display-m: clamp(1.5rem, 2.2vw, 2.1rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-xs: 0.78rem;
+
+  /* Geometry, Unified Column Gap & Rules */
+  --container: 1260px;
+  --gutter: clamp(1.25rem, 3.5vw, 3rem);
+  --gap-col: clamp(1.5rem, 3vw, 2.75rem);
+  --radius-card: 2px;
+  --radius-pill: 3px;
+  --radius-round: 999px;
+  --rule-hair: 1px;
+  --rule-head: 1px;
+
+  /* Layered Elevation (Solid Drawing depth, consistent top-left warm light) */
+  --shadow-card:
+    0 0 0 1px rgba(42, 28, 20, 0.05),
+    0.5px 1px 2px rgba(42, 28, 20, 0.07),
+    4px 10px 20px -8px rgba(42, 28, 20, 0.13),
+    16px 36px 64px -28px rgba(42, 28, 20, 0.24);
+  --shadow-soft:
+    0 1px 2px rgba(30, 22, 18, 0.05),
+    0 12px 32px -12px rgba(30, 22, 18, 0.14);
+  --shadow-drawer: -16px 0 56px rgba(24, 16, 12, 0.22);
+  --shadow-cake: drop-shadow(0 18px 28px rgba(30, 22, 18, 0.15));
+
+  /* UX Motion Principles Tokens */
+  --dur-instant: 80ms;
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Organic Tactile Grain & Cotton Stock Fibre (SVG feTurbulence) */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04 0.35' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='0.14'/%3E%3C/svg%3E");
+}

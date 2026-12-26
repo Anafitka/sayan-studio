@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каприза (Сладкий Каприз) | Кондитерский дом в Бишкеке</title>
+  <meta name="description" content="Кондитерская Сладкий Каприз в Бишкеке: торты на заказ, бенто-торты, фототорты, свежая выпечка и кофе с собой ежедневно с 08:00 до 23:30 на пр. Чуй, 703 и пр. Дэн Сяопина, 181.">
+  <meta property="og:title" content="Каприза (Сладкий Каприз) | Кондитерский дом в Бишкеке">
+  <meta property="og:description" content="Свежие торты, бенто-торты, выпечка и кофе с собой каждый день с 08:00 до 23:30 в Бишкеке.">
+  <meta property="og:image" content="assets/hero-chocolate-dome.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,400;0,500;1,400&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=3">
+</head>
+<body>
+  <!-- Living Atelier WebGL Cream & Caramel Air Backdrop -->
+  <div class="air-layer" aria-hidden="true">
+    <canvas id="kapriza-air"></canvas>
+  </div>
+
+  <!-- Minimalist Atelier Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-mark" href="#top" aria-label="Каприза, Сладкий Каприз, на главную">
+        <svg class="brand-seal" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1"/>
+          <circle cx="20" cy="20" r="14.5" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 2"/>
+          <text x="20" y="24.5" text-anchor="middle" fill="currentColor" font-family="Brygada 1918, Georgia, serif" font-size="14" font-weight="500">СК</text>
+        </svg>
+        <span>
+          <span class="brand-name">Каприза</span>
+          <span class="brand-sub">Сладкий Каприз, Бишкек</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Разделы сайта">
+        <a href="#showcase">Витрина дня</a>
+        <a href="#atelier">Торт на заказ</a>
+        <a href="#coffee">Кофейная карта</a>
+        <a href="#addresses">Адреса</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="box-btn" type="button" id="open-box-btn" aria-label="Открыть коробку заказа">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M5 8h14l1 12H4L5 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span>Коробка</span>
+          <span class="box-count" id="box-count">0</span>
+        </button>
+
+        <button class="menu-toggle" type="button" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+      <a href="#showcase">Витрина дня</a>
+      <a href="#atelier">Торт на заказ</a>
+      <a href="#coffee">Кофейная карта</a>
+      <a href="#addresses">Адреса в Бишкеке</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================
+         HERO: Above-the-fold Editorial Patisserie Stage
+         ===================================================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title in-rise" style="--d: 80ms">Торты и десерты ручной работы в Бишкеке</h1>
+          <p class="hero-lead in-rise" style="--d: 210ms">
+            Выпекаем на рассвете каждый день. Бенто-торты, классический бисквит, фототорты на праздник и свежий кофе с собой.
+          </p>
+
+          <div class="hero-actions in-rise" style="--d: 340ms">
+            <div class="magnet-wrap">
+              <a class="btn-primary" href="#atelier">
+                <span>Собрать торт на заказ</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+            <a class="link-under" href="#showcase">Открыть витрину дня</a>
+          </div>
+
+          <div class="hero-facts in-rise" style="--d: 460ms">
+            <div>
+              <span class="hero-fact-label">Открыты ежедневно</span>
+              <span class="hero-fact-val">08:00 - 23:30</span>
+            </div>
+            <div>
+              <span class="hero-fact-label">Два филиала</span>
+              <span class="hero-fact-val">пр. Чуй, 703 и Дэн Сяопина, 181</span>
+            </div>
+            <div>
+              <span class="hero-fact-label">Заказ в WhatsApp</span>
+              <a class="hero-fact-val" href="https://wa.me/996501323553" target="_blank" rel="noopener">+996 501 32 35 53</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matted Cotton Showcase + Atelier Sample Strip Tabs -->
+        <div class="hero-stage in-rise" style="--d: 260ms">
+          <div class="mat-frame">
+            <div class="mat-viewport" role="region" aria-label="Избранные десерты Каприза">
+              <figure class="mat-slide is-active" data-title="Темный ганаш и мадлен" data-note="Шоколадный мусс, бисквит и мягкий крем">
+                <img src="assets/hero-chocolate-dome.jpg" alt="Темный шоколадный муссовый десерт и печенье мадлен на сланце" width="1280" height="853">
+              </figure>
+              <figure class="mat-slide" data-title="Миндальный круассан" data-note="Слоеное тесто на сливочном масле к утреннему кофе">
+                <img src="assets/almond-croissant.jpg" alt="Свежий миндальный круассан в сахарной пудре на деревянном столе" width="1280" height="964">
+              </figure>
+              <figure class="mat-slide" data-title="Коробка макаронс" data-note="Миндальная мука, ягодный и фисташковый ганаш">
+                <img src="assets/macarons-box.jpg" alt="Ряды разноцветных пирожных макаронс в подарочной коробке" width="1280" height="853">
+              </figure>
+              <figure class="mat-slide" data-title="Сливочные рулеты" data-note="Нежный крем, кокосовая стружка и свежий бисквит">
+                <img src="assets/cream-rolls.jpg" alt="Сливочные десертные рулеты с кокосовой стружкой на темном сланце" width="1280" height="853">
+              </figure>
+
+              <div class="mat-scrim" aria-hidden="true"></div>
+              <div class="mat-caption">
+                <div>
+                  <div class="mat-caption-name" id="hero-cap-name">Темный ганаш и мадлен</div>
+                  <div class="mat-caption-note" id="hero-cap-note">Шоколадный мусс, бисквит и мягкий крем</div>
+                </div>
+                <span class="mat-edition" id="hero-edition">№ 01 / 04</span>
+              </div>
+            </div>
+
+            <div class="strip-rail" role="tablist" aria-label="Выбор десерта на витрине">
+              <button class="strip-tab" type="button" role="tab" aria-selected="true" style="--strip-color: var(--color-strip-1)">
+                <span class="strip-num">01</span>
+                <span class="strip-label">Шоколадный ганаш</span>
+              </button>
+              <button class="strip-tab" type="button" role="tab" aria-selected="false" style="--strip-color: var(--color-strip-2)">
+                <span class="strip-num">02</span>
+                <span class="strip-label">Круассаны утром</span>
+              </button>
+              <button class="strip-tab" type="button" role="tab" aria-selected="false" style="--strip-color: var(--color-strip-3)">
+                <span class="strip-num">03</span>
+                <span class="strip-label">Макаронс в коробке</span>
+              </button>
+              <button class="strip-tab" type="button" role="tab" aria-selected="false" style="--strip-color: var(--color-strip-4)">
+                <span class="strip-num">04</span>
+                <span class="strip-label">Сливочные рулеты</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: GSAP Scroll-Scrubbed Atelier Manifesto
+         ===================================================== -->
+    <section class="band-paper section-pad" aria-label="О кондитерской">
+      <div class="wrap manifesto-grid">
+        <div>
+          <p class="manifesto-text" id="manifesto-text">
+            Собственное производство в Бишкеке, где каждый бисквит, крем и глазурь готовятся в день выдачи, чтобы торт на вашем столе был свежим до последней крошки.
+          </p>
+          <p class="manifesto-note">
+            В кондитерском магазине Сладкий Каприз мы собираем как повседневные десерты к вечернему чаю, так и праздничные торты с фотопечатью или лаконичной надписью. Зайти за теплым кофе и пирожным можно с восьми утра и до половины двенадцатого ночи.
+          </p>
+        </div>
+
+        <figure class="craft-print">
+          <div class="craft-print-media">
+            <img src="assets/melted-chocolate.jpg" alt="Темперированный темный шоколад на деревянной ложке над чашей" width="1280" height="960" data-parallax>
+          </div>
+          <figcaption class="craft-print-cap">
+            <span>Собственный цех, темный шоколад и сливки</span>
+            <span>Бишкек</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: Витрина дня (Asymmetric Catalogue + Arc-Fly)
+         ===================================================== -->
+    <section class="band-linen section-pad" id="showcase">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Витрина дня</h2>
+            <p class="section-sub">Добавьте позиции в коробку и отправьте готовый список в WhatsApp, чтобы мы отложили заказ к вашему приезду. Цены указаны как ориентир по ассортименту.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Фильтр витрины">
+            <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">Все позиции</button>
+            <button class="filter-pill" type="button" data-filter="cakes" aria-pressed="false">Торты и бенто</button>
+            <button class="filter-pill" type="button" data-filter="pastry" aria-pressed="false">Выпечка и пирожные</button>
+            <button class="filter-pill" type="button" data-filter="coffee" aria-pressed="false">Кофе и наборы</button>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dessert-card is-featured" data-category="cakes">
+            <div class="dessert-photo">
+              <img src="assets/hero-chocolate-dome.jpg" alt="Фирменный шоколадный торт Графский с темным ганашем" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Фирменный торт «Графский»</h3>
+                <span class="dessert-weight">1.2 кг</span>
+              </div>
+              <p class="dessert-desc">Воздушный шоколадно-медовый бисквит, дробленый грецкий орех, мягкий сливочный крем и глянцевый темный шоколад сверху.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">1 650 сом</span>
+                <button class="add-btn" type="button" data-id="grafskiy" data-name="Фирменный торт «Графский» (1.2 кг)" data-price="1650" data-img="assets/hero-chocolate-dome.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card" data-category="pastry">
+            <div class="dessert-photo">
+              <img src="assets/almond-croissant.jpg" alt="Миндальный круассан с сахарной пудрой" loading="lazy" width="1280" height="964">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Миндальный круассан</h3>
+                <span class="dessert-weight">110 г</span>
+              </div>
+              <p class="dessert-desc">Хрустящая слоеная корочка, заварной миндальный франжипан внутри и легкая сахарная пудра.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">240 сом</span>
+                <button class="add-btn" type="button" data-id="croissant" data-name="Миндальный круассан" data-price="240" data-img="assets/almond-croissant.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card" data-category="pastry">
+            <div class="dessert-photo">
+              <img src="assets/macarons-box.jpg" alt="Набор макаронс 9 штук" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Набор макаронс, 9 шт</h3>
+                <span class="dessert-weight">270 г</span>
+              </div>
+              <p class="dessert-desc">Фисташка, малина, соленая карамель, бельгийский шоколад и черная смородина в подарочной коробке.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">950 сом</span>
+                <button class="add-btn" type="button" data-id="macarons9" data-name="Набор макаронс (9 шт)" data-price="950" data-img="assets/macarons-box.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card" data-category="cakes">
+            <div class="dessert-photo">
+              <img src="assets/castella-sponge.jpg" alt="Нежный бисквит медовый к чаю" loading="lazy" width="1280" height="850">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Медовый бисквит к чаю</h3>
+                <span class="dessert-weight">650 г</span>
+              </div>
+              <p class="dessert-desc">Мягкий ароматный бисквит на цветочном меде с тонкой карамельной корочкой, идеален к домашнему чаепитию.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">780 сом</span>
+                <button class="add-btn" type="button" data-id="castella" data-name="Медовый бисквит к чаю (650 г)" data-price="780" data-img="assets/castella-sponge.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card" data-category="pastry">
+            <div class="dessert-photo">
+              <img src="assets/cream-rolls.jpg" alt="Сливочно-кокосовые рулеты" loading="lazy" width="1280" height="853">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Сливочные рулеты, пара</h3>
+                <span class="dessert-weight">220 г</span>
+              </div>
+              <p class="dessert-desc">Два мягких бисквитных рулета со взбитым кремом и нежной кокосовой стружкой.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">360 сом</span>
+                <button class="add-btn" type="button" data-id="rolls" data-name="Сливочные рулеты (2 шт)" data-price="360" data-img="assets/cream-rolls.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card" data-category="coffee">
+            <div class="dessert-photo">
+              <img src="assets/hazelnut-pralines.jpg" alt="Шоколадные пралине с фундуком" loading="lazy" width="1280" height="705">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Фундучное пралине, 6 шт</h3>
+                <span class="dessert-weight">180 г</span>
+              </div>
+              <p class="dessert-desc">Конфеты ручной работы из молочного и темного шоколада с обжаренным фундуком.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">540 сом</span>
+                <button class="add-btn" type="button" data-id="pralines" data-name="Фундучное пралине (6 шт)" data-price="540" data-img="assets/hazelnut-pralines.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dessert-card is-featured" data-category="coffee">
+            <div class="dessert-photo">
+              <img src="assets/cappuccino-marble.jpg" alt="Капучино с какао и фирменным печеньем на мраморном столе" loading="lazy" width="1280" height="960">
+            </div>
+            <div class="dessert-body">
+              <div class="dessert-top">
+                <h3 class="dessert-name">Утренний сет: капучино и свежая выпечка</h3>
+                <span class="dessert-weight">300 мл + десерт</span>
+              </div>
+              <p class="dessert-desc">Двойной эспрессо с бархатной молочной пенкой и любая утренняя выпечка с витрины, чтобы забрать с собой по дороге на работу.</p>
+              <div class="dessert-foot">
+                <span class="dessert-price">390 сом</span>
+                <button class="add-btn" type="button" data-id="morning-set" data-name="Утренний сет: капучино + выпечка" data-price="390" data-img="assets/cappuccino-marble.jpg">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                  <span>В коробку</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: Letterpress Custom Cake Atelier Builder
+         ===================================================== -->
+    <section class="band-paper section-pad" id="atelier">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Соберите свой торт на заказ</h2>
+            <p class="section-sub">Бенто-торты, фототорты и праздничные торты с вашей надписью. Выберите параметры, посмотрите живой эскиз и отправьте заказ в WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="atelier-card">
+          <div class="builder-grid">
+            <div>
+              <div class="builder-group">
+                <span class="builder-label">1. Формат и вес</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-cake-size="Бенто-торт (450 г)" data-price="1200" data-time="За 4-6 часов" aria-pressed="true">Бенто 450 г</button>
+                  <button class="choice-chip" type="button" data-cake-size="Классический (1.5 кг)" data-price="2400" data-time="За 24 часа" aria-pressed="false">Классика 1.5 кг</button>
+                  <button class="choice-chip" type="button" data-cake-size="Праздничный (2.5 кг)" data-price="3900" data-time="За 24-48 часов" aria-pressed="false">Праздничный 2.5 кг</button>
+                  <button class="choice-chip" type="button" data-cake-size="Двухъярусный (4 кг)" data-price="6400" data-time="За 48 часов" aria-pressed="false">Двухъярусный 4 кг</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">2. Начинка и покрытие</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-cake-filling="Фирменный Графский (орех и шантильи)" data-glaze="#F6EFE5" data-rim="#7A5238" aria-pressed="true">Фирменный Графский</button>
+                  <button class="choice-chip" type="button" data-cake-filling="Бельгийский шоколад и вишня" data-glaze="#2D1E19" data-rim="#7A2E28" aria-pressed="false">Шоколад и вишня</button>
+                  <button class="choice-chip" type="button" data-cake-filling="Клубника и нежный маскарпоне" data-glaze="#F8EAE8" data-rim="#B36B70" aria-pressed="false">Клубника-маскарпоне</button>
+                  <button class="choice-chip" type="button" data-cake-filling="Медовик с соленой карамелью" data-glaze="#F2E2C9" data-rim="#B17D45" aria-pressed="false">Медовик и карамель</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">3. Оформление</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-cake-decor="Минимализм и надпись" data-price="0" data-mode="minimal" aria-pressed="true">Минимализм и надпись</button>
+                  <button class="choice-chip" type="button" data-cake-decor="Фотопечать на сахарной бумаге" data-price="350" data-mode="minimal" aria-pressed="false">Фотопечать (+350 сом)</button>
+                  <button class="choice-chip" type="button" data-cake-decor="Свежие ягоды и золотой штрих" data-price="500" data-mode="berries" aria-pressed="false">Свежие ягоды (+500 сом)</button>
+                </div>
+              </div>
+
+              <div class="builder-group">
+                <label class="builder-label" for="cake-inscription">4. Ваша надпись на торте</label>
+                <input class="ruled-input" id="cake-inscription" type="text" maxlength="24" value="Сладкий день" placeholder="Например: С днем рождения, Алина!">
+              </div>
+
+              <div class="builder-group">
+                <span class="builder-label">5. Где забрать заказ</span>
+                <div class="choice-row">
+                  <button class="choice-chip" type="button" data-cake-branch="пр. Чуй, 703" aria-pressed="true">пр. Чуй, 703</button>
+                  <button class="choice-chip" type="button" data-cake-branch="пр. Дэн Сяопина, 181" aria-pressed="false">пр. Дэн Сяопина, 181</button>
+                  <button class="choice-chip" type="button" data-cake-branch="Доставка по Бишкеку" aria-pressed="false">Доставка по Бишкеку</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Top-Down Custom Cake Visual Preview -->
+            <div class="cake-preview-box">
+              <div class="cake-stage" id="cake-stage" aria-label="Живой эскиз вашего торта">
+                <svg class="cake-svg" viewBox="0 0 280 280" fill="none" role="img" aria-label="Эскиз торта с вашей надписью">
+                  <!-- Porcelain plate -->
+                  <circle cx="140" cy="140" r="130" fill="#FDFBF7" stroke="#DFD2C1" stroke-width="1.5"/>
+                  <circle cx="140" cy="140" r="118" stroke="#EAE0D2" stroke-width="1"/>
+                  <!-- Cake outer sponge/cream border -->
+                  <circle id="svg-cake-outer" cx="140" cy="140" r="98" fill="#7A5238"/>
+                  <!-- Cake top glaze -->
+                  <circle id="svg-cake-top" cx="140" cy="140" r="90" fill="#F6EFE5"/>
+                  <!-- Piped buttercream inner ring -->
+                  <circle id="svg-cake-ring" cx="140" cy="140" r="78" stroke="#7A5238" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.55"/>
+                  <!-- Optional fresh berries wreath -->
+                  <g id="svg-cake-berries" style="opacity: 0; transition: opacity 280ms ease">
+                    <circle cx="140" cy="60" r="9" fill="#7A2E28"/>
+                    <circle cx="158" cy="64" r="6" fill="#3B2E4A"/>
+                    <circle cx="122" cy="64" r="6.5" fill="#9E3A34"/>
+                    <circle cx="172" cy="74" r="7" fill="#7A2E28"/>
+                    <circle cx="108" cy="75" r="5.5" fill="#3B2E4A"/>
+                    <path d="M148 52c8 2 13 6 12 10-7-1-12-4-12-10Z" fill="#5E7354"/>
+                    <path d="M132 53c-8 2-12 6-11 10 7-1 11-4 11-10Z" fill="#5E7354"/>
+                  </g>
+                  <!-- Live Custom Inscription (auto-wrapped inside inner ring) -->
+                  <text id="svg-cake-text" x="140" y="144" text-anchor="middle" fill="#2D1E19" font-family="Brygada 1918, Georgia, serif" font-style="italic" font-size="20" font-weight="500">
+                    <tspan id="svg-cake-line1" x="140" dy="0">Сладкий день</tspan>
+                    <tspan id="svg-cake-line2" x="140" dy="0"></tspan>
+                  </text>
+                </svg>
+              </div>
+
+              <div class="cake-summary">
+                <div class="cake-summary-row">
+                  <span>Формат</span>
+                  <strong id="sum-size">Бенто-торт (450 г), За 4-6 часов</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Начинка</span>
+                  <strong id="sum-filling">Фирменный «Графский» (орех и шантильи)</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Декор</span>
+                  <strong id="sum-decor">Минимализм и надпись</strong>
+                </div>
+                <div class="cake-summary-row">
+                  <span>Получение</span>
+                  <strong id="sum-branch">пр. Чуй, 703</strong>
+                </div>
+
+                <div class="cake-total-line">
+                  <span>Ориентир</span>
+                  <span class="cake-total-price" id="sum-price">от 1 200 сом</span>
+                </div>
+
+                <a class="btn-primary cake-cta" id="cake-wa-order" href="https://wa.me/996501323553" target="_blank" rel="noopener">
+                  <span>Отправить заказ в WhatsApp</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6"/>
+                  </svg>
+                </a>
+                <p class="cake-disclaimer">Точную стоимость и детали оформления кондитер подтвердит в чате WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: Кофейная карта (Atelier Ruled Ledger)
+         ===================================================== -->
+    <section class="band-linen section-pad" id="coffee">
+      <div class="wrap coffee-grid">
+        <div>
+          <h2 class="section-title">Кофе с собой с восьми утра</h2>
+          <p class="section-sub">Варим классику на свежей обжарке к круассану или куску торта. Заберите стакан по пути или закажите вместе с десертами.</p>
+
+          <div class="ledger">
+            <div class="ledger-row">
+              <div>
+                <div class="ledger-name">Двойной эспрессо</div>
+                <span class="ledger-note">Насыщенный, темный шоколад и орех в послевкусии</span>
+              </div>
+              <span class="ledger-vol">60 мл</span>
+              <span class="ledger-price">130 сом</span>
+            </div>
+
+            <div class="ledger-row">
+              <div>
+                <div class="ledger-name">Капучино с какао</div>
+                <span class="ledger-note">Мягкая молочная пена и щепотка натурального какао</span>
+              </div>
+              <span class="ledger-vol">300 мл</span>
+              <span class="ledger-price">190 сом</span>
+            </div>
+
+            <div class="ledger-row">
+              <div>
+                <div class="ledger-name">Карамельный раф «Каприз»</div>
+                <span class="ledger-note">Сливки, ванильный сахар и домашняя соленая карамель</span>
+              </div>
+              <span class="ledger-vol">350 мл</span>
+              <span class="ledger-price">240 сом</span>
+            </div>
+
+            <div class="ledger-row">
+              <div>
+                <div class="ledger-name">Флэт уайт</div>
+                <span class="ledger-note">Двойная порция эспрессо и шелковое молоко</span>
+              </div>
+              <span class="ledger-vol">220 мл</span>
+              <span class="ledger-price">200 сом</span>
+            </div>
+
+            <div class="ledger-row">
+              <div>
+                <div class="ledger-name">Ягодный или облепиховый чай</div>
+                <span class="ledger-note">Горячий авторский чай с медом, к свежему бисквиту</span>
+              </div>
+              <span class="ledger-vol">400 мл</span>
+              <span class="ledger-price">210 сом</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="portrait-mat">
+          <div class="portrait-mat-frame">
+            <img src="assets/espresso-pour.jpg" alt="Свежий эспрессо льется из рожковой кофемашины в стеклянные стаканы" loading="lazy" width="960" height="1438" data-parallax>
+          </div>
+          <figcaption class="craft-print-cap">
+            <span>Кофе с собой, ежедневно 08:00 - 23:30</span>
+            <span>Сладкий Каприз</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 6: Два адреса в Бишкеке
+         ===================================================== -->
+    <section class="band-paper section-pad" id="addresses">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Два адреса в Бишкеке</h2>
+            <p class="section-sub">Приходите выбрать десерт прямо с витрины или пишите заранее в WhatsApp, чтобы забрать торт без ожидания.</p>
+          </div>
+          <a class="btn-outline" href="https://www.instagram.com/sladkiikapriz.kg/" target="_blank" rel="noopener">Instagram @sladkiikapriz.kg</a>
+        </div>
+
+        <div class="branches-grid">
+          <article class="branch-card">
+            <h3 class="branch-title">Проспект Чуй, 703</h3>
+            <p class="branch-meta">Район Кызыл-Аскер / Сельсоветская. Основная витрина, свежие торты, выпечка и кофе с собой.</p>
+            <p class="branch-meta"><strong>Ежедневно:</strong> 08:00 - 23:30</p>
+            <div class="branch-links">
+              <a class="link-under" href="https://wa.me/996501323553" target="_blank" rel="noopener">Написать в WhatsApp</a>
+              <a class="link-under" href="tel:+996501323553">+996 501 32 35 53</a>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <h3 class="branch-title">Проспект Дэн Сяопина, 181</h3>
+            <p class="branch-meta">Кондитерский магазин и выдача заказных тортов, бенто-тортов и наборов к празднику.</p>
+            <p class="branch-meta"><strong>Ежедневно:</strong> 08:00 - 23:30</p>
+            <div class="branch-links">
+              <a class="link-under" href="https://wa.me/996501323553" target="_blank" rel="noopener">Уточнить наличие</a>
+              <a class="link-under" href="https://www.instagram.com/sladkiikapriz.kg/" target="_blank" rel="noopener">Фото работ в Instagram</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Atelier Footer with Proper Wikimedia Commons Photo Attributions -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-wordmark">Каприза</div>
+          <p class="footer-sub">Кондитерский дом Сладкий Каприз (СК), Бишкек</p>
+        </div>
+        <nav class="footer-nav" aria-label="Ссылки в подвале">
+          <a href="#showcase">Витрина дня</a>
+          <a href="#atelier">Торт на заказ</a>
+          <a href="#coffee">Кофе с собой</a>
+          <a href="https://wa.me/996501323553" target="_blank" rel="noopener">WhatsApp +996 501 32 35 53</a>
+          <a href="https://www.instagram.com/sladkiikapriz.kg/" target="_blank" rel="noopener">@sladkiikapriz.kg</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Демонстрационный концепт-сайт, созданный студией AKSI (Бишкек)</span>
+        <span class="footer-credits">
+          Фото:
+          <a href="https://commons.wikimedia.org/wiki/File:Aldea_dessert_plating.jpg" target="_blank" rel="noopener">Edsel Little</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Workshop_Coffee_Lab_2025-06-27.jpg" target="_blank" rel="noopener">Andy Li</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Arc-en-ciel_comestible.jpg" target="_blank" rel="noopener">Sunny Ripert</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:2018-12-20-Turkish_pastry_with_cream_filling-1253.jpg" target="_blank" rel="noopener">Superbass</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Castella_002.jpg" target="_blank" rel="noopener">Ocdp</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:A_cup_of_coffee_in_Mohk.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA / CC0)
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Box Drawer («Ваша коробка») -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="box-drawer" id="box-drawer" aria-hidden="true" aria-label="Ваша коробка заказа">
+    <div class="drawer-head">
+      <h2>Ваша коробка</h2>
+      <button class="close-btn" type="button" id="close-box-btn" aria-label="Закрыть коробку">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="drawer-list"></div>
+
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>Ориентир к оплате</span>
+        <strong id="drawer-total-price">0 сом</strong>
+      </div>
+      <a class="btn-primary" id="drawer-wa-btn" style="width: 100%" href="https://wa.me/996501323553" target="_blank" rel="noopener">
+        <span>Оформить заказ в WhatsApp</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Peak-End Toast Notification -->
+  <div class="toast" id="kapriza-toast" role="status" aria-live="polite"></div>
+
+  <!-- Local GSAP 3.15.1 copied directly from user's Projects/websites/gsap-3.15.1 -->
+  <script src="./vendor/gsap.min.js" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./kapriza-air.js" defer></script>
+  <script src="./kapriza-app.js" defer></script>
+</body>
+</html>
